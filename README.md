@@ -17,8 +17,9 @@ A GitOps-style workspace for Abu Taher / TRTT-VOYAGE to discover worthwhile publ
 - Creates a small, evidence-backed contribution plan.
 - Tracks authorization, fork/branch/commit/PR links, tests, and maintainer feedback.
 - Preserves an append-only history of contribution attempts and outcomes.
+- Provides a central, link-based map of Owner-designated repositories and their evidence.
 
-This is an operations and evidence hub—not a mirror of upstream repositories, not a bulk crawler, and not an automatic PR sender.
+This is an operations and evidence hub—not a mirror of upstream repositories, not a bulk crawler, and not an automatic PR sender. Source code remains in its canonical repository; this hub stores navigation, audit records, contribution plans, and evidence links.
 
 ## Operating workflow
 
@@ -27,6 +28,7 @@ This is an operations and evidence hub—not a mirror of upstream repositories, 
 See:
 - [Blueprint](docs/BLUEPRINT.md)
 - [GitOps workflow](docs/WORKFLOW.md)
+- [Repository map — connected project index](docs/REPOSITORY-MAP.md)
 - [Contribution ledger](docs/CONTRIBUTION-LEDGER.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
@@ -56,6 +58,10 @@ See:
 
 ## Repository map
 
+The [Repository Map](docs/REPOSITORY-MAP.md) is the central navigation layer. Each entry points to its original repository, project documentation, relevant issues/PRs, and recorded audit status. It does not duplicate source code or imply that an unverified project is approved for reuse.
+
+## Hub structure
+
 ```text
 .github/
   ISSUE_TEMPLATE/
@@ -65,6 +71,7 @@ See:
 docs/
   BLUEPRINT.md
   WORKFLOW.md
+  REPOSITORY-MAP.md
   CONTRIBUTION-LEDGER.md
 templates/
   REPOSITORY-AUDIT.md
@@ -77,8 +84,9 @@ SECURITY.md
 
 ## Current workspace status
 
-- Hub setup: **PR review required**.
-- Upstream repositories modified by this setup: **0**.
+- Repository map: **one connected repository recorded; see [REPOSITORY-MAP.md](docs/REPOSITORY-MAP.md)**.
+- Upstream source code copied into this hub: **0 files**.
+- Upstream repositories modified by this hub change: **0**.
 - Hub license: **NOT SET — WAITING FOR OWNER**. No license file is added by this change.
 - CI/test execution: **NOT TESTED** unless a specific check is linked in the contribution ledger.
 
