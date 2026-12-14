@@ -35,8 +35,8 @@ This ledger tracks candidate work and verified outcomes. Keep it factual and app
 | Date (UTC) | Event | Evidence | Status |
 |---|---|---|---|
 | 2026-12-14 | Documentation PR #3 merged in the TRTT fork | [PR #3](https://github.com/TRTT-VOYAGE/intern-backend-practise/pull/3) · merge commit `c405410` | MERGED |
-| 2026-12-15 | Public repository metadata, README, package metadata, license paths, and PR state inspected | [Repository](https://github.com/TRTT-VOYAGE/intern-backend-practise) · [Original upstream](https://github.com/shiuly-28/intern-backend-practise) | AUDIT PARTIAL |
-| 2026-12-15 | Added central navigation and audit record to this Hub; no backend files changed | [Repository Map](REPOSITORY-MAP.md) | WAITING FOR OWNER |
+| 2026-12-15 | Public repository metadata, README, package metadata, license paths, and PR state inspected | [Repository](https://github.com/TRTT-VOYAGE/intern-backend-practise) · [Original upstream](https://github.com/shiuly-28/intern-backend-practise) | NOT VERIFIED — LICENSE GATE BLOCKED |
+| 2026-12-15 | Added central navigation and audit record to this Hub; no backend files changed | [Repository Map](REPOSITORY-MAP.md) | PASS — HUB INDEX ONLY |
 
 ## Record template
 
