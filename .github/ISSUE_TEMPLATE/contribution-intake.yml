@@ -1,0 +1,61 @@
+name: Contribution intake
+description: Propose a candidate open-source contribution for review.
+title: "[INTAKE] "
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to record a candidate. Do not include passwords, tokens, private messages, or confidential data.
+  - type: input
+    id: upstream
+    attributes:
+      label: Canonical upstream repository URL
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: Related issue or discussion URL
+      placeholder: https://github.com/owner/repository/issues/123
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and evidence
+      description: Describe the problem and link to public evidence.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License identifier and evidence URL
+      placeholder: MIT — link to LICENSE file
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing issue / PR overlap
+      description: List related open or closed work, or explain what was checked.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Smallest useful proposed contribution
+    validations:
+      required: true
+  - type: checkboxes
+    id: safeguards
+    attributes:
+      label: Intake safeguards
+      options:
+        - label: I checked the repository's contribution and security guidance.
+          required: true
+        - label: I understand that public visibility is not a license.
+          required: true
+        - label: I have not included secrets or private data.
+          required: true
