@@ -1,7 +1,6 @@
 name: Contribution intake
 description: Propose a candidate open-source contribution for review.
 title: "[INTAKE] "
-labels: ["triage"]
 body:
   - type: markdown
     attributes:
