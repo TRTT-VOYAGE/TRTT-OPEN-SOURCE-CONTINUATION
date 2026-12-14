@@ -4,9 +4,11 @@ This ledger tracks candidate work and verified outcomes. Keep it factual and app
 
 ## Active queue
 
+No upstream candidate has been fully audited and authorized in this ledger yet. Add a record only after collecting public evidence; use **BLOCKED** where licensing, maintainer policy, or permission is unclear.
+
 | Local ID | Upstream repository | Task / issue | License gate | Authorization | Status | Branch / PR | Last checked |
 |---|---|---|---|---|---|---|---|
-| OSCI-0001 | TBD | Candidate intake pending | NOT VERIFIED | WAITING FOR OWNER | TODO | — | — |
+| — | — | No verified intake yet | NOT VERIFIED | WAITING FOR OWNER | TODO | — | — |
 
 ## Record template
 
