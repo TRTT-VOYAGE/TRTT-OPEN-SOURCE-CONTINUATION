@@ -4,11 +4,39 @@ This ledger tracks candidate work and verified outcomes. Keep it factual and app
 
 ## Active queue
 
-No upstream candidate has been fully audited and authorized in this ledger yet. Add a record only after collecting public evidence; use **BLOCKED** where licensing, maintainer policy, or permission is unclear.
-
 | Local ID | Upstream repository | Task / issue | License gate | Authorization | Status | Branch / PR | Last checked |
 |---|---|---|---|---|---|---|---|
-| — | — | No verified intake yet | NOT VERIFIED | WAITING FOR OWNER | TODO | — | — |
+| OSCI-0001 | [TRTT-VOYAGE/intern-backend-practise](https://github.com/TRTT-VOYAGE/intern-backend-practise) (fork of [shiuly-28/intern-backend-practise](https://github.com/shiuly-28/intern-backend-practise)) | Central repository-map registration; PR #3 documentation refresh is already merged | BLOCKED — LICENSE UNVERIFIED | PASS for Hub indexing only; WAITING FOR OWNER for any further backend changes | BLOCKED — LICENSE UNVERIFIED for source reuse or derivative contribution | [Merged PR #3](https://github.com/TRTT-VOYAGE/intern-backend-practise/pull/3); no new backend PR | 2026-12-15 |
+
+## OSCI-0001 — Intern Backend Practice repository-map registration
+
+- **Upstream / tracked repository:** [TRTT-VOYAGE/intern-backend-practise](https://github.com/TRTT-VOYAGE/intern-backend-practise)
+- **Original upstream:** [shiuly-28/intern-backend-practise](https://github.com/shiuly-28/intern-backend-practise)
+- **Canonical tracked repository:** `TRTT-VOYAGE/intern-backend-practise`
+- **Default branch / checked at:** `main` / 2026-12-15
+- **Relevant merged work:** [PR #3 — docs: refresh README and add project wiki](https://github.com/TRTT-VOYAGE/intern-backend-practise/pull/3)
+- **PR #3 outcome:** MERGED on 2026-12-14; merge commit `c4054103c38751b7e21daa1adbe5fa150ce07918`.
+- **Project summary:** TypeScript REST API practice project using Express 5, Prisma 7, PostgreSQL, Redis, and pnpm, according to its README.
+- **License and evidence:** No root `LICENSE` file was found in the TRTT fork or original upstream during this check. The fork's `package.json` declares `ISC`, but package metadata alone does not establish repository-wide reuse rights.
+- **License gate:** **BLOCKED — LICENSE UNVERIFIED** for copying, adapting, or submitting derivative source contributions.
+- **Contribution guide / security policy:** Root `CONTRIBUTING.md` and `SECURITY.md` were not found in the fork at the time checked.
+- **Known project limitations (README):** login controller incomplete; registration/avatar flow partial; some Redis demo handlers incomplete; automated tests not configured (the current `pnpm test` placeholder exits with an error).
+- **Existing PR overlap:** PR #3 is closed and merged; no open PRs were returned by the repository search at intake.
+- **Owner authorization:** PASS for adding this repository's public links and audit record to this Hub only. Any further code or documentation changes in the backend repository require separate scope/authorization and a resolved license gate.
+- **Branch / commit / PR:** Hub-only integration branch; no backend branch or PR created by this task.
+- **Checks actually run:** GitHub repository metadata and selected public files inspected; PR #3 metadata verified; missing license/contribution/security files checked through GitHub contents lookup.
+- **Checks not run:** Backend install, build, tests, API requests, database/Redis integrations, security scan, and Hub CI.
+- **Maintainer outcome:** PR #3 merged; no claim is made about runtime readiness.
+- **Current status:** Repository indexed in the Hub; source reuse/contribution remains **BLOCKED — LICENSE UNVERIFIED**.
+- **Next action / owner:** Owner may obtain license clarification from the original maintainer and decide whether to authorize a specific backend task.
+
+### Dated event log
+
+| Date (UTC) | Event | Evidence | Status |
+|---|---|---|---|
+| 2026-12-14 | Documentation PR #3 merged in the TRTT fork | [PR #3](https://github.com/TRTT-VOYAGE/intern-backend-practise/pull/3) · merge commit `c405410` | MERGED |
+| 2026-12-15 | Public repository metadata, README, package metadata, license paths, and PR state inspected | [Repository](https://github.com/TRTT-VOYAGE/intern-backend-practise) · [Original upstream](https://github.com/shiuly-28/intern-backend-practise) | NOT VERIFIED — LICENSE GATE BLOCKED |
+| 2026-12-15 | Added central navigation and audit record to this Hub; no backend files changed | [Repository Map](REPOSITORY-MAP.md) | PASS — HUB INDEX ONLY |
 
 ## Record template
 
