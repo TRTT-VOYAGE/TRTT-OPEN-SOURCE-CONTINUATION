@@ -58,7 +58,7 @@ See:
 
 ## Repository map
 
-The [Repository Map](docs/REPOSITORY-MAP.md) is the central navigation layer. Each entry points to its original repository, project documentation, relevant issues/PRs, and recorded audit status. It does not duplicate source code or imply that an unverified project is approved for reuse.
+The [Repository Map](docs/REPOSITORY-MAP.md) is the central navigation layer. It links the original repositories, project documentation, relevant issues/PRs, and recorded audit status. It does not duplicate source code or imply that an unverified project is approved for reuse.
 
 ## Hub structure
 
@@ -84,7 +84,7 @@ SECURITY.md
 
 ## Current workspace status
 
-- Repository map: **one connected repository recorded; see [REPOSITORY-MAP.md](docs/REPOSITORY-MAP.md)**.
+- Repository map: **two candidates indexed; see [REPOSITORY-MAP.md](docs/REPOSITORY-MAP.md)**.
 - Upstream source code copied into this hub: **0 files**.
 - Upstream repositories modified by this hub change: **0**.
 - Hub license: **NOT SET — WAITING FOR OWNER**. No license file is added by this change.
