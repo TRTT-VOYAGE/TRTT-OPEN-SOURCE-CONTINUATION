@@ -15,14 +15,13 @@ This page is the central navigation and evidence index for repositories explicit
 TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION (this Hub)
   ├── Repository Map (this page)
   ├── Contribution Ledger
-  └── OSCI-0001 · intern-backend-practise
-        ├── TRTT-VOYAGE fork (canonical tracked repo)
-        │     ├── README and setup guide
-        │     ├── Versioned project wiki (docs/wiki/)
-        │     ├── API specification (openApi/)
-        │     ├── Source (src/)
-        │     └── PR #3 — merged documentation refresh
-        └── Original upstream: shiuly-28/intern-backend-practise
+  ├── OSCI-0001 · intern-backend-practise
+  │     └── TRTT-VOYAGE fork / merged documentation PR #3
+  └── OSCI-0002 · BeepAssignment
+        └── Original public repository: zaaves/BeepAssignment
+              ├── README / assessment brief
+              ├── Python job-feed implementation and tests
+              └── Fork / upstream contribution: NOT CREATED
 ```
 
 ## Connected repositories
@@ -50,7 +49,7 @@ TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION (this Hub)
 | Fork root license | **NOT FOUND** at root during this audit |
 | Contribution/security guides | Root `CONTRIBUTING.md` and `SECURITY.md` **NOT FOUND** during this audit |
 | Source reuse / derivative contribution gate | **BLOCKED — LICENSE UNVERIFIED** |
-| Hub indexing permission | **PASS** — this repository's public links and evidence are recorded here |
+| Hub indexing permission | **PASS** — public links and audit record are recorded here |
 | Backend modifications in this task | **0** |
 
 ### Audit notes
@@ -60,6 +59,41 @@ TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION (this Hub)
 - The package manifest's `license: ISC` field was observed, but there is no repository-level license file in either checked repository root. Do not treat package metadata as sufficient proof of rights to reuse the whole fork or upstream source.
 - PR #3 is verified as merged on 2026-12-14. Its description says the work was documentation-only; build, automated tests, API requests, and service integrations were **NOT TESTED**.
 - This Hub entry is an index/audit record, not a security certification, production-readiness approval, or license grant.
+
+### OSCI-0002 — BeepAssignment (public candidate registration)
+
+| Field | Verified information |
+|---|---|
+| Original repository | [zaaves/BeepAssignment](https://github.com/zaaves/BeepAssignment) |
+| Owner / visibility | `zaaves` / public |
+| Default branch | `main` |
+| Project type | Python job-feed hiring/practice assessment |
+| Project summary | Cleans a supplied fictional job-post dataset into a fresher-focused feed; repository also contains search and a small HTTP JSON API implementation. |
+| Assessment brief | [ISSUE.md](https://github.com/zaaves/BeepAssignment/blob/main/ISSUE.md) |
+| README | [README.md](https://github.com/zaaves/BeepAssignment/blob/main/README.md) |
+| Implementation notes | [NOTES.md](https://github.com/zaaves/BeepAssignment/blob/main/NOTES.md) |
+| Feed implementation | [jobfeed/feed.py](https://github.com/zaaves/BeepAssignment/blob/main/jobfeed/feed.py) |
+| HTTP server | [server.py](https://github.com/zaaves/BeepAssignment/blob/main/server.py) |
+| Tests | [tests/](https://github.com/zaaves/BeepAssignment/tree/main/tests) |
+| Pull requests | [All pull requests](https://github.com/zaaves/BeepAssignment/pulls) |
+| Issues | [All issues](https://github.com/zaaves/BeepAssignment/issues) |
+| Actions | [GitHub Actions](https://github.com/zaaves/BeepAssignment/actions) |
+| Root license | **NOT FOUND** during this audit |
+| Contribution / security policy | **NOT VERIFIED**; no root guide was confirmed in this intake |
+| Existing work observed | README still says three tests fail; NOTES and current source describe fixes, search support, and the HTTP endpoint. |
+| Test execution | **NOT TESTED** — source and test files were inspected; pytest was not run. |
+| Public deployment | **NOT DONE**, according to NOTES.md |
+| Upstream fork / branch / PR | **NOT CREATED** |
+| Source reuse / derivative contribution gate | **BLOCKED — LICENSE UNVERIFIED** |
+| Hub registration | **PASS** — link-only candidate record; no upstream files changed |
+
+#### Audit notes and safe next step
+
+- Static inspection found fresher filtering, city normalization/deduplication, a `search()` function, and a `GET /jobs` endpoint in the current repository snapshot. This is not a test result.
+- The README's “Three tests fail today” statement appears stale relative to NOTES.md and the current implementation; propose a README status clarification only after maintainer expectations and license/permission are clear.
+- No claim is made that tests pass, the service is deployed, or the project is production-ready.
+- The target repository's current GitHub connection grants read access only; no upstream branch or PR was created.
+- This registration does not assert that the repository owner is among the Hub Owner's followed accounts.
 
 ## How to use this spider web
 
@@ -73,7 +107,7 @@ TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION (this Hub)
 
 - Add repositories one at a time after verifying their identity and public status.
 - Keep each repository's code and Git history in its own repository.
-- Store only useful project metadata, public links, evidence, and contribution records here.
+- Store only useful project metadata, public links, and audit evidence here.
 - Never import private repositories, secrets, private data, or unlicensed source code.
 - Record reverse links only when the target repository's rules and license permit the change and the Owner has authorized that exact edit.
 - Keep the ledger factual and append-only; do not imply that a planned link or audit is a completed contribution.
