@@ -79,6 +79,7 @@ Copy this block for each candidate.
 - **Issue or discussion:**
 - **License and evidence:**
 - **Contribution guide / security policy:**
+- **Existing PR/issue overlap:**
 - **Problem and user impact:**
 - **Proposed smallest change:**
 - **Acceptance criteria:**
