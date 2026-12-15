@@ -1,8 +1,12 @@
+<div align="center">
+
 # TRTT VOYAGE · OPEN SOURCE CONTRIBUTION
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 *Respect upstream. Contribute with evidence. Let maintainers decide.*
+
+</div>
 
 A GitOps-style workspace for Abu Taher / TRTT-VOYAGE to discover worthwhile public open-source tasks, audit upstream rules, prepare focused contributions, and track maintainer outcomes.
 
@@ -73,6 +77,9 @@ templates/
   REPOSITORY-AUDIT.md
   CONTRIBUTION-PLAN.md
   PR-EVIDENCE.md
+README.md
+CONTRIBUTING.md
+SECURITY.md
 ```
 
 ## Current workspace status
