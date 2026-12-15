@@ -7,6 +7,7 @@ This ledger tracks candidate work and verified outcomes. Keep it factual and app
 | Local ID | Upstream repository | Task / issue | License gate | Authorization | Status | Branch / PR | Last checked |
 |---|---|---|---|---|---|---|---|
 | OSCI-0001 | [TRTT-VOYAGE/intern-backend-practise](https://github.com/TRTT-VOYAGE/intern-backend-practise) (fork of [shiuly-28/intern-backend-practise](https://github.com/shiuly-28/intern-backend-practise)) | Central repository-map registration; PR #3 documentation refresh is already merged | BLOCKED — LICENSE UNVERIFIED | PASS for Hub indexing only; WAITING FOR OWNER for any further backend changes | BLOCKED — LICENSE UNVERIFIED for source reuse or derivative contribution | [Merged PR #3](https://github.com/TRTT-VOYAGE/intern-backend-practise/pull/3); no new backend PR | 2026-12-15 |
+| OSCI-0002 | [zaaves/BeepAssignment](https://github.com/zaaves/BeepAssignment) | Public candidate registration and static intake audit; no upstream code change authorized or created | BLOCKED — LICENSE UNVERIFIED | PASS for this Hub-only link/index PR; no upstream implementation authorization | REGISTERED IN HUB; source contribution BLOCKED | No upstream fork, branch, commit, or PR created | 2026-12-15 |
 
 ## OSCI-0001 — Intern Backend Practice repository-map registration
 
@@ -38,6 +39,34 @@ This ledger tracks candidate work and verified outcomes. Keep it factual and app
 | 2026-12-15 | Public repository metadata, README, package metadata, license paths, and PR state inspected | [Repository](https://github.com/TRTT-VOYAGE/intern-backend-practise) · [Original upstream](https://github.com/shiuly-28/intern-backend-practise) | NOT VERIFIED — LICENSE GATE BLOCKED |
 | 2026-12-15 | Added central navigation and audit record to this Hub; no backend files changed | [Repository Map](REPOSITORY-MAP.md) | PASS — HUB INDEX ONLY |
 
+## OSCI-0002 — BeepAssignment public candidate registration
+
+- **Original upstream:** [zaaves/BeepAssignment](https://github.com/zaaves/BeepAssignment)
+- **Repository identity:** public repository owned by `zaaves`; default branch `main`.
+- **Project summary:** Python job-feed assessment using a fictional job-post dataset, fresher filtering, search, and a small HTTP JSON endpoint.
+- **Evidence reviewed:** [README](https://github.com/zaaves/BeepAssignment/blob/main/README.md) · [ISSUE.md](https://github.com/zaaves/BeepAssignment/blob/main/ISSUE.md) · [NOTES.md](https://github.com/zaaves/BeepAssignment/blob/main/NOTES.md) · [feed.py](https://github.com/zaaves/BeepAssignment/blob/main/jobfeed/feed.py) · [server.py](https://github.com/zaaves/BeepAssignment/blob/main/server.py) · [tests directory](https://github.com/zaaves/BeepAssignment/tree/main/tests).
+- **License:** No root `LICENSE` file was found during this audit. **BLOCKED — LICENSE UNVERIFIED** for copying, adapting, or submitting derivative code.
+- **Contribution/security policy:** NOT VERIFIED; no root guide was confirmed in this intake.
+- **Existing work / overlap:** README says three tests fail; NOTES.md and current source describe fixes, search support, and an HTTP API. This appears to be a documentation-status mismatch worth confirming with the maintainer before proposing a change.
+- **Static source inspection:** Current files contain fresher filtering, city normalization/deduplication, `search()`, and `GET /jobs`. This is a source observation only, not a successful test result.
+- **Checks actually run:** GitHub repository metadata and selected public files inspected; root license path checked; current Hub open-PR search returned no open PRs for this task.
+- **Checks not run:** `pytest`, installation, server execution, API requests, deployment verification, and security scanning.
+- **Test status:** **NOT TESTED**.
+- **Deployment status:** **NOT DONE**, according to NOTES.md.
+- **Owner authorization:** PASS for this Hub-only registration PR. No permission is implied for changing the upstream repository.
+- **Upstream permissions:** Current GitHub connection reports read-only access to `zaaves/BeepAssignment`; no upstream fork, branch, commit, issue, or PR was created.
+- **Hub branch / PR:** Recorded by the Hub integration PR that carries this entry; no upstream branch or PR.
+- **Current status:** **REGISTERED IN HUB**; any derivative/source contribution remains **BLOCKED — LICENSE UNVERIFIED**.
+- **Next action:** If pursuing a contribution, ask the upstream maintainer about licensing and confirm whether a README clarification is wanted. Only then prepare a separate scoped plan.
+
+### Dated event log
+
+| Date (UTC) | Event | Evidence | Status |
+|---|---|---|---|
+| 2026-12-15 | Public repository metadata and selected README, assessment, notes, implementation, and test files inspected | [zaaves/BeepAssignment](https://github.com/zaaves/BeepAssignment) | PASS — STATIC INTAKE ONLY |
+| 2026-12-15 | Root license not found; test suite not executed; no upstream write permission | [Repository](https://github.com/zaaves/BeepAssignment) · [README](https://github.com/zaaves/BeepAssignment/blob/main/README.md) · [NOTES](https://github.com/zaaves/BeepAssignment/blob/main/NOTES.md) | BLOCKED — LICENSE / NOT TESTED |
+| 2026-12-15 | Added link-only candidate entry to the Hub on an isolated feature branch | [Repository Map](REPOSITORY-MAP.md) | WAITING FOR OWNER REVIEW |
+
 ## Record template
 
 Copy this block for each candidate.
@@ -50,7 +79,6 @@ Copy this block for each candidate.
 - **Issue or discussion:**
 - **License and evidence:**
 - **Contribution guide / security policy:**
-- **Existing PR/issue overlap:**
 - **Problem and user impact:**
 - **Proposed smallest change:**
 - **Acceptance criteria:**
