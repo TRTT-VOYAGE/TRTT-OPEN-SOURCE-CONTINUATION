@@ -101,3 +101,15 @@ SECURITY.md
 ---
 
 **TRTT VOYAGE · TRUTH · CODE · RESPECT · CONTRIBUTION**
+
+---
+
+## Public Spider Web Connection
+
+- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
+- **Repository role:** Open-source contribution audit and evidence workspace
+- **Directory relationship:** Public portfolio listing and navigation only.
+- **Technical dependency:** `false` — this listing does not establish runtime, API, shared-data, deployment, or automated workflow integration.
+- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
+
+The listing is for discovery only. It does not authorize upstream code reuse or contributions to any third-party repository. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or technical integration.
