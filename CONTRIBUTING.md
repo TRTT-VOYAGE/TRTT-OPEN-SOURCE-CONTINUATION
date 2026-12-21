@@ -24,6 +24,17 @@ Complete the repository audit and contribution plan first:
 
 **No license or unclear reuse rights means BLOCKED.** Do not copy, modify, or submit derivative upstream code until the permission question is resolved. Public visibility alone is not a license.
 
+## Lightweight local preflight
+
+Before opening a Pull Request, run these checks from the repository root:
+
+```bash
+git diff --check
+git status --short
+```
+
+Review the complete diff after the checks. `git diff --check` catches whitespace errors; it does not replace project tests, license review, or maintainer approval.
+
 ## Pull request standard
 
 Every PR should explain:
