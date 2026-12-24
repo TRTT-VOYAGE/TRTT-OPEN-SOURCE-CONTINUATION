@@ -8,7 +8,7 @@ spider_web:
   control_plane: "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY"
   fleet_registry_pr: 603
   discovery_status: "REPOSITORY_SEARCH_VERIFIED"
-  node_manifest_status: "PROPOSED_IN_THIS_PULL_REQUEST"
+  node_manifest_status: "MERGED_IN_DEFAULT_BRANCH"
   technical_edge_status: "NOT_RUNTIME_TESTED"
 repository_purpose: "Evidence hub for auditing upstream rules, licenses, contribution policies, authorization, PR outcomes, and append-only contribution history; it is not a bulk crawler or automatic PR sender."
 operating_contract:
@@ -20,5 +20,15 @@ operating_contract:
   preserve_repository_ownership_and_release_process: true
 validation:
   metadata_source: "repository README reviewed for this change"
-  workflow_status: "PENDING"
-  integration_status: "NOT_YET_MERGED_OR_RUNTIME_TESTED"
+  workflow_status: "NOT_RUN"
+  integration_status: "REGISTRY_MEMBERSHIP_MERGED; TECHNICAL_RUNTIME_NOT_TESTED"
+
+evidence:
+  registration_pr: 9
+  registration_pr_url: "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION/pull/9"
+  registration_head_sha: "915c78c627c1d9a61f49decf6ef06509f8825bc6"
+  registration_merge_commit_sha: "3cf68ecc5ee18f484003e2abef3da1fa966becc8"
+  registration_merged_at: "2026-12-23T11:48:37Z"
+  github_merged_metadata_readback: "PASS"
+  exact_head_workflow_runs: "NONE_RETURNED; WORKFLOW_STATUS_NOT_RUN"
+  technical_api_or_runtime_link: "NOT_TESTED"
