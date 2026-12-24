@@ -30,6 +30,7 @@ See:
 - [GitOps workflow](docs/WORKFLOW.md)
 - [Repository map — connected project index](docs/REPOSITORY-MAP.md)
 - [Contribution ledger](docs/CONTRIBUTION-LEDGER.md)
+- [Upstream authorization record template](templates/UPSTREAM-AUTHORIZATION-RECORD.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
 

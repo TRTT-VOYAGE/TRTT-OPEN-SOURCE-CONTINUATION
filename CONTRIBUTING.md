@@ -12,7 +12,7 @@ Thanks for helping improve the Open Source Contribution workspace.
 
 ## Before contributing to an upstream repository
 
-Complete the repository audit and contribution plan first:
+Complete the repository audit and contribution plan first, then record the exact Owner decision using the [Upstream Authorization Record](templates/UPSTREAM-AUTHORIZATION-RECORD.md):
 
 - Verify the canonical repository and default branch.
 - Read its README, CONTRIBUTING guide, Code of Conduct, SECURITY policy, and issue/PR templates where present.
