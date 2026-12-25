@@ -46,3 +46,18 @@ These fields are appended to the CSV and are separate from Spider Web node state
 | last_build_verified_utc | Date of the last evidence-backed build verification; blank until performed |
 
 Do not treat default values as completed audits. No row is automatically eligible, approved, implemented, verified or released.
+
+
+## Five mandatory canonical dimensions
+
+Every CSV row carries these five summary columns. The offline validator ensures they mirror the detailed evidence fields; do not edit the summary independently.
+
+| Canonical field | Source / meaning |
+|---|---|
+| `UPSTREAM_REFERENCE` | `upstream_full_name` or `upstream_url`; otherwise `NOT VERIFIED` |
+| `LICENSE_REVIEW` | Mirrors `license_status`; not a license grant |
+| `INDEPENDENT_BUILD` | `build_track / build_status`; initially `UNASSESSED / NOT_STARTED` |
+| `CHILD_PR` | Mirrors `child_node_pr_url`; otherwise `NOT_RECORDED` |
+| `LIVE_STATUS` | Mirrors `spider_web_status`; LIVE is not build readiness |
+
+See [Owner Decision](OWNER-DECISION-INDEPENDENT-ECOSYSTEM.md) for the binding operating rules.
