@@ -8,6 +8,7 @@ integration works.
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 import sys
 
@@ -18,6 +19,8 @@ CONTROL_PLANE = "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY"
 
 def validate_document(document: object, expected_node_id: str) -> list[str]:
     errors: list[str] = []
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", expected_node_id):
+        errors.append("expected_node_id must use OWNER/REPOSITORY format")
     if not isinstance(document, dict):
         return ["manifest root must be a YAML mapping"]
 
