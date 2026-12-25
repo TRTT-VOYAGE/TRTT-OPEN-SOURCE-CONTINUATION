@@ -86,3 +86,16 @@ The validator checks CSV structure and internal consistency only. It cannot cert
 **Master:** [TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) · **Mother:** [#703 — OPEN / UNMERGED](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/703)
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.**
+
+
+## 06 — TRTT Independent Build
+
+**Strategic direction: build TRTT's own ecosystem.** Upstream remains a provenance and rights reference—not the default source of implementation code.
+
+- [Independent Build Strategy](docs/INDEPENDENT-BUILD-STRATEGY.md)
+- [Independent Module Record](templates/INDEPENDENT-MODULE.md)
+
+The default is GREENFIELD or CLEAN-ROOM implementation from TRTT-owned requirements. Licensed adaptation is an exception requiring file-level license review and recorded approval. Fork history and license evidence remain preserved. No repository is automatically promoted to build-ready.
+
+The CSV now includes independent-build tracking columns. All existing records start as `UNASSESSED` / `NOT_STARTED`; this is deliberately not a claim that any of the 332 repositories is approved for implementation.
+
