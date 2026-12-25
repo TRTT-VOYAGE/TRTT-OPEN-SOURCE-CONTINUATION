@@ -41,3 +41,16 @@ Unknown values must be NOT VERIFIED. Never infer facts from repository names.
 
 ## Initial snapshot
 332 unique Fork records reconciled to Mother v3 #703 as of 2026-12-25 UTC: 286 LIVE, 33 WAITING, 13 BLOCKED. The registry does not fabricate upstream owner, live PR state, or license verification when the source snapshot lacks evidence.
+
+
+## Independent Build control plane
+
+TRTT Independent Build is a separate development track. It consumes requirements and approved specifications; it does not depend on importing upstream implementation code.
+
+- Default mode: GREENFIELD.
+- Alternative: clean-room reimplementation from independently authored requirements.
+- Exception: licensed adaptation only after source-file scope, notices, obligations and compatibility are reviewed.
+- Each module has a specification, architecture decision, owner, feature branch, Child PR, test evidence, rights record and release status.
+- Spider Web LIVE is not build eligibility. The registry tracks these states independently.
+
+See [TRTT Independent Build Strategy](INDEPENDENT-BUILD-STRATEGY.md) and [Independent Module Record](../templates/INDEPENDENT-MODULE.md).
