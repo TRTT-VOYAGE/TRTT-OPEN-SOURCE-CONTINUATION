@@ -99,3 +99,8 @@ The default is GREENFIELD or CLEAN-ROOM implementation from TRTT-owned requireme
 
 The CSV now includes independent-build tracking columns. All existing records start as `UNASSESSED` / `NOT_STARTED`; this is deliberately not a claim that any of the 332 repositories is approved for implementation.
 
+
+
+## Owner decision — Independent Software Ecosystem
+
+Abu Taher has approved the Independent Build direction and its binding safeguards. See [Owner Decision](docs/OWNER-DECISION-INDEPENDENT-ECOSYSTEM.md). Every registry row carries the five canonical dimensions: `UPSTREAM_REFERENCE`, `LICENSE_REVIEW`, `INDEPENDENT_BUILD`, `CHILD_PR`, and `LIVE_STATUS`. Historical records are preserved; unknowns remain unknown; one Child PR per unit of work; human owner only merges.
