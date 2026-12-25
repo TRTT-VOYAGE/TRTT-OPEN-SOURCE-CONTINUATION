@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Offline integrity validator for the TRTT Fork Registry CSV.
+
+This checks data shape and internal consistency only. It does not verify
+GitHub's current state, license rights, permissions, tests, runtime, or deploys.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+from collections import Counter
+from pathlib import Path
+import sys
+
+REQUIRED_COLUMNS = {
+    "repo_full_name", "fork_url", "upstream_full_name", "upstream_url",
+    "original_owner", "visibility", "archived", "license_id",
+    "license_status", "license_evidence_ref", "spider_web_status",
+    "child_node_pr_url", "parent_node_pr_url", "care_status",
+    "last_verified_utc", "evidence_source", "notes",
+}
+NODE_STATES = {"LIVE", "WAITING", "BLOCKED"}
+CARE_STATES = {"NOT STARTED", "IN PROGRESS", "DONE", "BLOCKED"}
+LICENSE_STATES = {"RECORDED_NOT_REAUDITED", "NOT_VERIFIED", "BLOCKED"}
+
+
+def validate_rows(rows: list[dict[str, str]]) -> list[str]:
+    errors: list[str] = []
+    if not rows:
+        return ["registry contains no data rows"]
+    seen: set[str] = set()
+    for line, row in enumerate(rows, start=2):
+        name = (row.get("repo_full_name") or "").strip()
+        if not name.startswith("TRTT-VOYAGE/") or name.count("/") != 1:
+            errors.append(f"line {line}: invalid repo_full_name")
+        if name in seen:
+            errors.append(f"line {line}: duplicate repo_full_name {name}")
+        seen.add(name)
+        expected_url = f"https://github.com/{name}" if name else ""
+        if row.get("fork_url") != expected_url:
+            errors.append(f"line {line}: fork_url does not match repo_full_name")
+        if row.get("spider_web_status") not in NODE_STATES:
+            errors.append(f"line {line}: invalid spider_web_status")
+        if row.get("care_status") not in CARE_STATES:
+            errors.append(f"line {line}: invalid care_status")
+        if row.get("license_status") not in LICENSE_STATES:
+            errors.append(f"line {line}: invalid license_status")
+        child = (row.get("child_node_pr_url") or "").strip()
+        if row.get("spider_web_status") == "LIVE":
+            expected_prefix = f"https://github.com/{name}/pull/"
+            if not child.startswith(expected_prefix):
+                errors.append(f"line {line}: LIVE row must have its own child PR URL")
+        elif child:
+            errors.append(f"line {line}: non-LIVE row must not claim a child node PR")
+        if row.get("spider_web_status") == "BLOCKED":
+            if row.get("license_status") != "BLOCKED":
+                errors.append(f"line {line}: BLOCKED node must have BLOCKED license_status")
+            if not (row.get("notes") or "").strip():
+                errors.append(f"line {line}: BLOCKED row must explain its blocker")
+        if row.get("license_status") == "RECORDED_NOT_REAUDITED":
+            if not (row.get("license_evidence_ref") or "").strip():
+                errors.append(f"line {line}: recorded license needs an evidence reference")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("csv_path", nargs="?", default="data/fork-registry.csv")
+    args = parser.parse_args()
+    path = Path(args.csv_path)
+    try:
+        with path.open(newline="", encoding="utf-8") as handle:
+            reader = csv.DictReader(handle)
+            headers = set(reader.fieldnames or [])
+            rows = list(reader)
+    except (OSError, csv.Error) as exc:
+        print(f"FAIL: cannot read registry: {exc}", file=sys.stderr)
+        return 1
+    missing = REQUIRED_COLUMNS - headers
+    if missing:
+        print("FAIL: missing columns: " + ", ".join(sorted(missing)), file=sys.stderr)
+        return 1
+    errors = validate_rows(rows)
+    if errors:
+        for error in errors:
+            print("FAIL: " + error, file=sys.stderr)
+        return 1
+    counts = Counter(row["spider_web_status"] for row in rows)
+    print(f"PASS: {len(rows)} unique Fork records; " +
+          ", ".join(f"{key}={counts.get(key, 0)}" for key in ("LIVE", "WAITING", "BLOCKED")))
+    print("License rights, live GitHub state, tests, runtime and deployment: NOT VERIFIED by this validator.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
