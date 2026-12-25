@@ -39,7 +39,7 @@ These fields are appended to the CSV and are separate from Spider Web node state
 | implementation_mode | Default proposal; `CLEAN_ROOM_PREFERRED` does not authorize code use |
 | build_status | Work lifecycle; all rows start `NOT_STARTED` |
 | design_spec_ref | Link to an approved module specification; blank until one exists |
-| source_code_origin | Whether third-party code was imported; initial value `NO_CODE_IMPORTED` is a registry default, not an audit of every repository |
+| source_code_origin | Whether third-party code was imported; initial value `NOT_ASSESSED` means source origin has not been audited |
 | license_gate | Rights gate for any proposed code/asset use; initial value `NOT_VERIFIED` |
 | independent_review_status | Review state for TRTT-authored implementation; initially `NOT_REVIEWED` |
 | release_status | Release lifecycle; initially `NOT_RELEASED` |
