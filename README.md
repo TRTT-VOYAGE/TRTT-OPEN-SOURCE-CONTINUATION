@@ -1,195 +1,88 @@
-![TRTT Open Source Continuation — Respect](trtt-open-source-continuation-respect.jpeg)
-
 <div align="center">
 
-# TRTT  · OPEN SOURCE CONTINUATION
+# 👑 TRTT · FORK REGISTRY CONTROL CENTER
 
-TRTT VOYAGE · Open Source Continuation — continuing forked work with care and respect for owners, licenses and README. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
+**OPEN SOURCE CONTINUATION · SPIDER WEB FORK OPERATIONS**
 
----open-source-continuation👑🕸️
-fork-continuation
-continuation-charter
-open-source
-github-community
-github-lovers
-open-source-community
-developer-community
-community-platform
-spider-web-index
-repository-index
-project-discovery
-open-source-discovery
-maintainer-appreciation
-respect-maintainers
-license-respect
-attribution
-give-back
-ai-assisted-development
-human-led-ai
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.**
 
-## 📜 Continuation Charter — রাজার জন্য
-
-> HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
-> এই অংশটা প্রতিটা নতুন Chat-এ আগে পড়বে।
-> পড়া ছাড়া কোনো Fork-এ কাজ শুরু করবে না।
-
-### এই Repo কি
-TRTT-OPEN-SOURCE-CONTINUATION হইলো
-আমার সব Fork করা Repo-র
-যত্ন আর কাজের হিসাবের খাতা।
-অন্যের শুরু করা কাজ,
-যত্ন কইরা আগাইয়া নেওয়াই এই খাতার গল্প।
-
-### সম্মানের নিয়ম
-- মালিকের নাম আগে, আমার নাম পরে।
-- License কখনো মুছবে না, বদলাইবে না।
-- আসল README-র প্রতি সম্মান,
-  নিজের লেখা আলাদা অংশে যোগ করবে।
-- License না থাকলে বা বোঝা না গেলে
-  BLOCKED লিখবে, কোড বদলাইবে না,
-  OWNER-রে জানাইবে।
-
-### কাজের নিয়ম
-- কাজ খালি নিজের Fork-এ।
-- upstream আসল Repo-তে PR না,
-  OWNER নিজে না কইলে।
-- যত্ন মানে ছোট উন্নতি, ০.১% হইলেও:
-  ভুল ঠিক, ভাঙা লিংক জোড়া,
-  README পরিষ্কার, Test যোগ,
-  নিজের দরকারমতো সাজানো।
-- প্রতিটা বদলের কারণ লিখবে,
-  কি বদলাইলা আর কেন বদলাইলা।
-
-### হিসাবের নিয়ম
-প্রতিটা Fork-এর জন্য এই খাতায় থাকবে:
-আসল Repo · মালিকের নাম · License ·
-আমার Fork-এর লিংক · কি যত্ন নিলাম ·
-তারিখ · অবস্থা (DONE / WAITING / BLOCKED)
-জালের Mother v2 #702-এর লিংকও থাকবে।
-
-### তোমার স্বাধীনতা
-এই নিয়মের ভিতরে নিজের মতো সাজাইবে।
-কোন Fork আগে, কি যত্ন নিবে,
-নিজে ঠিক করবে, OWNER-রে রিপোর্ট দিবে।
-নিয়মের বাইরে যাইতে হইলে আগে জিজ্ঞাসা।
-
-### ক্রম
-আগে পুরা Spider Web জাল,
-তারপর Fork-এর যত্ন, একটা একটা।
-জাল শেষ না হইলে যত্ন শুরু না।
-
-🚫 MERGE খালি OWNER-এর অনুমতিতে।
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
-*Respect upstream. Contribute with evidence. Let maintainers decide.*
+[LOOP BOSS CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) · [Permanent Mother v3 #703](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/703)
 
 </div>
 
-A GitOps-style workspace for Abu Taher / TRTT-VOYAGE to discover worthwhile public open-source tasks, audit upstream rules, prepare focused contributions, and track maintainer outcomes.
+## 01 — Mission
 
-## What this repository does
+This is the Fork Registry Control Center for TRTT-VOYAGE. It records each owner-held fork's identity, original source, original owner, license evidence, Spider Web lineage, node PR, care history, and verification state. It is an evidence hub—not a source-code mirror, license grant, automatic synchronizer, or proof that every fork is safe to modify.
 
-- Audits candidate repositories before work begins.
-- Checks licenses, contribution guides, security policies, existing issues, and open PRs.
-- Creates a small, evidence-backed contribution plan.
-- Tracks authorization, fork/branch/commit/PR links, tests, and maintainer feedback.
-- Preserves an append-only history of contribution attempts and outcomes.
-- Provides a central, link-based map of Owner-designated repositories and their evidence.
+## 02 — Two control planes, one evidence chain
 
-This is an operations and evidence hub—not a mirror of upstream repositories, not a bulk crawler, and not an automatic PR sender. Source code remains in its canonical repository; this hub stores navigation, audit records, contribution plans, and evidence links.
+| Control plane | Responsibility | Authority |
+|---|---|---|
+| **LOOP BOSS CORE** | Spider Web topology, node PRs, parent-child lineage, network node status | [Mother v3 #703](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/703) |
+| **FORK REGISTRY** | Fork identity, upstream provenance, license evidence, care history and reconciliation | [Registry CSV](data/fork-registry.csv) + [Fork Ledger](docs/FORK-LEDGER.md) |
 
-## Operating workflow
+Registry data is reconciled against a versioned Mother v3 snapshot through reviewed GitHub PRs. This is auditable, PR-based exchange—not live API exchange or automatic two-way sync.
 
-`INTAKE → AUDIT → LICENSE/POLICY GATE → BLUEPRINT → OWNER AUTHORIZATION → BRANCH → IMPLEMENT → TEST → DIFF/READ-BACK → PR → MAINTAINER REVIEW → LEDGER UPDATE`
+## 03 — Reconciled inventory snapshot
 
-See:
-- [Blueprint](docs/BLUEPRINT.md)
-- [GitOps workflow](docs/WORKFLOW.md)
-- [Repository map — connected project index](docs/REPOSITORY-MAP.md)
-- [Contribution ledger](docs/CONTRIBUTION-LEDGER.md)
-- [Fork continuation ledger — 332 Forks and Spider Web status](docs/FORK-LEDGER.md)
-- [Upstream authorization record template](templates/UPSTREAM-AUTHORIZATION-RECORD.md)
-- [Contributing guide](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
+Source: Mother v3 #703 branch `docs/spider-web-index-mother-v3-successor-20261225`, dated 2026-12-25 UTC.
 
-## Non-negotiable boundaries
+| Spider Web state | Forks | Meaning |
+|---|---:|---|
+| LIVE | **286** | Documentation-only node PR recorded OPEN / UNMERGED in source snapshot |
+| WAITING | **33** | Not onboarded; eligibility/evidence remains pending |
+| BLOCKED | **13** | License evidence unverified; do not promote or modify |
+| **Total** | **332** | Unique Fork records |
 
-1. **Upstream owners retain control.** Public visibility is not blanket permission to copy, modify, or submit derivative code.
-2. **License first.** If the license is absent or unclear, mark the task **BLOCKED — LICENSE UNVERIFIED**. Do not copy or modify upstream code until rights are clear.
-3. **Repository-specific authorization.** A general request to build this hub does not authorize changes in every upstream repository. Obtain explicit authorization for each target repository and task.
-4. **No duplicate work.** Inspect open issues and PRs before proposing a change; coordinate with maintainers where scope is unclear.
-5. **No unsafe automation.** No mass issue/PR creation, credential storage, forced pushes, or hidden background crawling.
-6. **Owner-controlled decisions.** AI may prepare evidence and PRs; Abu Taher reviews and decides. Never self-approve or merge on the Owner's behalf.
-7. **Truthful reporting.** A plan is not implementation; a PR is not a merge; a merge is not proof of production behavior.
+**286 + 33 + 13 = 332.** LIVE is a documentation-node state only; it does not mean code care, tests, security review, or deployment are complete. Current GitHub PR states must be rechecked before action.
 
-## Status vocabulary
+## 04 — Start here
 
-| Status | Meaning |
-|---|---|
-| PASS | The named check ran and evidence was inspected. |
-| FAIL | The named check ran and failed. |
-| NOT TESTED | The check was not run. |
-| NOT VERIFIED | Reliable evidence is missing. |
-| BLOCKED | A specific license, policy, permission, or dependency prevents progress. |
-| TODO | Work remains. |
-| WAITING FOR OWNER | An explicit Owner decision is required. |
-| WAITING FOR MAINTAINER | Upstream review or clarification is pending. |
+1. [Fork Registry CSV — one row per fork](data/fork-registry.csv)
+2. [Fork Ledger — readable inventory and PR lineage](docs/FORK-LEDGER.md)
+3. [Registry Architecture](docs/REGISTRY-ARCHITECTURE.md)
+4. [Data Dictionary](docs/REGISTRY-DATA-DICTIONARY.md)
+5. [Mother ↔ Registry Sync Contract](docs/SYNC-CONTRACT.md)
+6. [Fork Record Template](templates/FORK-RECORD.md)
 
-## Repository map
-
-The [Repository Map](docs/REPOSITORY-MAP.md) is the central navigation layer. It links the original repositories, project documentation, relevant issues/PRs, and recorded audit status. It does not duplicate source code or imply that an unverified project is approved for reuse.
-
-## Hub structure
+## 05 — Architecture
 
 ```text
-.github/
-  ISSUE_TEMPLATE/
-    config.yml
-    contribution-intake.yml
-  PULL_REQUEST_TEMPLATE.md
-docs/
-  BLUEPRINT.md
-  WORKFLOW.md
-  REPOSITORY-MAP.md
-  CONTRIBUTION-LEDGER.md
-  FORK-LEDGER.md
-templates/
-  REPOSITORY-AUDIT.md
-  CONTRIBUTION-PLAN.md
-  PR-EVIDENCE.md
-README.md
-CONTRIBUTING.md
-SECURITY.md
+LOOP BOSS CORE / Mother v3 #703
+        │ versioned source evidence
+        ▼
+FORK REGISTRY CONTROL CENTER
+  ├── data/fork-registry.csv
+  ├── docs/FORK-LEDGER.md
+  ├── docs/REGISTRY-ARCHITECTURE.md
+  ├── docs/REGISTRY-DATA-DICTIONARY.md
+  ├── docs/SYNC-CONTRACT.md
+  ├── templates/FORK-RECORD.md
+  └── offline validator + CI tests
+        │
+        ▼
+TRTT-VOYAGE-owned forks (only after gates and Owner authorization)
+        └── upstream PR only with separate explicit authorization
 ```
 
-## Current workspace status
+## 06 — Non-negotiable safeguards
 
-- Repository map: **two candidates indexed; see [REPOSITORY-MAP.md](docs/REPOSITORY-MAP.md)**.
-- Upstream source code copied into this hub: **0 files**.
-- Upstream repositories modified by this hub change: **0**.
-- Hub license: **NOT SET — WAITING FOR OWNER**. No license file is added by this change.
-- CI/test execution: **NOT TESTED** unless a specific check is linked in the contribution ledger.
+- Human Owner has final review and merge authority. **AI never merges any PR.**
+- Mother v3 #703 remains OPEN / UNMERGED; do not merge or close it.
+- Do not touch the 33 HOLD / WAITING records or 13 BLOCKED records without explicit Owner authorization and verified evidence.
+- Work only in an authorized TRTT-VOYAGE-owned fork. No upstream change without separate exact authorization.
+- Preserve upstream license, copyright, attribution, and original README.
+- Unknown values stay `NOT VERIFIED`; never guess owner, license, URL, PR, or parent link.
+- Documentation node status is not code-care completion. A PR is not a merge; a merge is not production proof.
+- Never store credentials, tokens, secrets, or private personal data.
 
-## Start a contribution
+## 07 — Operating lifecycle
 
-1. Add a candidate to the ledger.
-2. Complete the [repository audit template](templates/REPOSITORY-AUDIT.md).
-3. Complete the [contribution plan](templates/CONTRIBUTION-PLAN.md).
-4. Stop if license, maintainer policy, or authorization is unclear.
-5. Use a focused branch and PR; record actual checks and the outcome.
+`DISCOVER → IDENTIFY → VERIFY UPSTREAM → LICENSE/POLICY GATE → RECORD LINEAGE → OWNER REVIEW → AUTHORIZED CARE → TEST → PR → MAINTAINER OUTCOME → APPEND HISTORY`
 
----
+The validator checks CSV structure and internal consistency only. It cannot certify license rights, live GitHub state, tests, runtime, or deployment.
 
-**TRTT VOYAGE · TRUTH · CODE · RESPECT · CONTRIBUTION**
+**Owner:** Abu Taher · TRTT-VOYAGE · **DIAMOND KING OPS**  
+**Master:** [TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) · **Mother:** [#703 — OPEN / UNMERGED](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/703)
 
----
-
-## Public Spider Web Connection
-
-- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
-- **Repository role:** Open-source contribution audit and evidence workspace
-- **Directory relationship:** Public portfolio listing and navigation only.
-- **Technical dependency:** `false` — this listing does not establish runtime, API, shared-data, deployment, or automated workflow integration.
-- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
-
-The listing is for discovery only. It does not authorize upstream code reuse or contributions to any third-party repository. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or technical integration.
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING.**
