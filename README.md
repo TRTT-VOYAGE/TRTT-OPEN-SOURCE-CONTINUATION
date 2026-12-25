@@ -4,6 +4,7 @@
 
 # TRTT  · OPEN SOURCE CONTINUATION
 
+TRTT VOYAGE · Open Source Continuation — continuing forked work with care and respect for owners, licenses and README. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 ---
 
 ## 📜 Continuation Charter — রাজার জন্য
