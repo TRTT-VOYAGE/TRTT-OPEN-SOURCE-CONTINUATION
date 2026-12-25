@@ -1,0 +1,29 @@
+# Fork Registry Data Dictionary
+
+The machine-readable register is [`data/fork-registry.csv`](../data/fork-registry.csv). It is a dated evidence snapshot, not a live API mirror.
+
+| Field | Meaning |
+|---|---|
+| repo_full_name | Canonical TRTT-VOYAGE fork identity |
+| fork_url | Owner-held fork URL |
+| upstream_full_name / upstream_url | Original source; NOT VERIFIED when not evidenced |
+| original_owner | Verified original owner/maintainer; otherwise NOT VERIFIED |
+| visibility / archived | Last verified repository state; otherwise NOT VERIFIED |
+| license_id | Exact recorded license label, UNVERIFIED, or NOT VERIFIED |
+| license_status | RECORDED_NOT_REAUDITED, NOT_VERIFIED, or BLOCKED |
+| license_evidence_ref | Source reference for recorded license assertion |
+| spider_web_status | LIVE, WAITING, or BLOCKED from Mother v3 snapshot |
+| child_node_pr_url | Documentation-only node PR URL for LIVE rows |
+| parent_node_pr_url | Parent/lineage PR URL when source row contains it |
+| care_status | Separate care lifecycle: NOT STARTED, IN PROGRESS, DONE, BLOCKED |
+| last_verified_utc | Source snapshot date; not proof every field was re-audited |
+| evidence_source | Exact Mother v3 source branch/file |
+| notes | Blocker or caveat; never put secrets here |
+
+## Interpretation rules
+- RECORDED_NOT_REAUDITED means a license label exists in the Mother snapshot but the source license was not reopened in this registry refresh. It is not approval for code reuse.
+- NOT_VERIFIED means the source snapshot lacks sufficient evidence.
+- BLOCKED is a hard stop until evidence and Owner direction are obtained.
+- LIVE means only that a documentation node PR is recorded in the source snapshot.
+- Blank parent PR means no parent link was present in that captured row; it does not mean no lineage exists.
+- Never replace unknown values with guesses. Append dated corrections with evidence.
