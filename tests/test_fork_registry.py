@@ -22,6 +22,15 @@ def record(name="TRTT-VOYAGE/example", status="LIVE", child="https://github.com/
         "last_verified_utc": "2026-12-25",
         "evidence_source": "Mother v3 #703",
         "notes": notes,
+        "build_track": "UNASSESSED",
+        "implementation_mode": "CLEAN_ROOM_PREFERRED",
+        "build_status": "NOT_STARTED",
+        "design_spec_ref": "",
+        "source_code_origin": "NOT_ASSESSED",
+        "license_gate": "NOT_VERIFIED",
+        "independent_review_status": "NOT_REVIEWED",
+        "release_status": "NOT_RELEASED",
+        "last_build_verified_utc": "",
     }
 
 
@@ -41,6 +50,21 @@ class ForkRegistryTests(unittest.TestCase):
         blocked = record(status="BLOCKED", child="", license_status="BLOCKED")
         errors = validate_rows([blocked])
         self.assertTrue(any("explain its blocker" in error for error in errors))
+
+    def test_accepts_unassessed_build_defaults(self):
+        self.assertEqual(validate_rows([record()]), [])
+
+    def test_rejects_unknown_build_status(self):
+        item = record()
+        item["build_status"] = "MAGICALLY_DONE"
+        errors = validate_rows([item])
+        self.assertTrue(any("invalid build_status" in error for error in errors))
+
+    def test_rejects_unverified_source_origin_label(self):
+        item = record()
+        item["source_code_origin"] = "NO_CODE_IMPORTED"
+        errors = validate_rows([item])
+        self.assertTrue(any("invalid source_code_origin" in error for error in errors))
 
     def test_rejects_non_live_with_child_pr(self):
         waiting = record(status="WAITING")
