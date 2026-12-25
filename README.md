@@ -84,6 +84,7 @@ See:
 - [GitOps workflow](docs/WORKFLOW.md)
 - [Repository map — connected project index](docs/REPOSITORY-MAP.md)
 - [Contribution ledger](docs/CONTRIBUTION-LEDGER.md)
+- [Fork continuation ledger — 332 Forks and Spider Web status](docs/FORK-LEDGER.md)
 - [Upstream authorization record template](templates/UPSTREAM-AUTHORIZATION-RECORD.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
@@ -128,6 +129,7 @@ docs/
   WORKFLOW.md
   REPOSITORY-MAP.md
   CONTRIBUTION-LEDGER.md
+  FORK-LEDGER.md
 templates/
   REPOSITORY-AUDIT.md
   CONTRIBUTION-PLAN.md
