@@ -1,0 +1,24 @@
+name: Fork Registry Integrity
+on:
+  pull_request:
+    paths:
+      - "data/fork-registry.csv"
+      - "scripts/validate_fork_registry.py"
+      - "tests/test_fork_registry.py"
+      - ".github/workflows/fork-registry-validation.yml"
+permissions:
+  contents: read
+jobs:
+  registry-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run registry contract tests
+        run: python -m unittest discover -s tests -p "test_fork_registry.py" -v
+      - name: Validate registry data
+        run: python scripts/validate_fork_registry.py data/fork-registry.csv
