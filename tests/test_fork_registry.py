@@ -31,6 +31,11 @@ def record(name="TRTT-VOYAGE/example", status="LIVE", child="https://github.com/
         "independent_review_status": "NOT_REVIEWED",
         "release_status": "NOT_RELEASED",
         "last_build_verified_utc": "",
+        "UPSTREAM_REFERENCE": "NOT VERIFIED",
+        "LICENSE_REVIEW": license_status,
+        "INDEPENDENT_BUILD": "UNASSESSED / NOT_STARTED",
+        "CHILD_PR": child or "NOT_RECORDED",
+        "LIVE_STATUS": status,
     }
 
 
@@ -50,6 +55,18 @@ class ForkRegistryTests(unittest.TestCase):
         blocked = record(status="BLOCKED", child="", license_status="BLOCKED")
         errors = validate_rows([blocked])
         self.assertTrue(any("explain its blocker" in error for error in errors))
+
+    def test_rejects_mismatched_canonical_live_status(self):
+        item = record()
+        item["LIVE_STATUS"] = "WAITING"
+        errors = validate_rows([item])
+        self.assertTrue(any("LIVE_STATUS" in error for error in errors))
+
+    def test_rejects_mismatched_canonical_child_pr(self):
+        item = record()
+        item["CHILD_PR"] = "NOT_RECORDED"
+        errors = validate_rows([item])
+        self.assertTrue(any("CHILD_PR" in error for error in errors))
 
     def test_accepts_unassessed_build_defaults(self):
         self.assertEqual(validate_rows([record()]), [])
