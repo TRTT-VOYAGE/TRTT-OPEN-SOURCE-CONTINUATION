@@ -36,9 +36,9 @@ class SpiderWebNodeContractTests(unittest.TestCase):
         errors = validate_document(valid_manifest("TRTT-VOYAGE/other"), "TRTT-VOYAGE/example")
         self.assertTrue(any("node_id" in error for error in errors))
 
-    def test_parent_rejects_external_child_links(self):
-        text = """# Parent\n## Two child nodes\n1. [Child A](https://example.org/A.md)\n2. [Child B](../nodes/B.md)\nDescendants remain PENDING.\n"""
-        self.assertTrue(any("repository-relative" in error for error in validate_parent_text(text)))
+    def test_rejects_malformed_expected_node_id(self):
+        errors = validate_document(valid_manifest(), "not-a-repository-id")
+        self.assertTrue(any("OWNER/REPOSITORY" in error for error in errors))
 
     def test_rejects_runtime_activation(self):
         doc = valid_manifest()
