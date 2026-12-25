@@ -27,3 +27,22 @@ The machine-readable register is [`data/fork-registry.csv`](../data/fork-registr
 - LIVE means only that a documentation node PR is recorded in the source snapshot.
 - Blank parent PR means no parent link was present in that captured row; it does not mean no lineage exists.
 - Never replace unknown values with guesses. Append dated corrections with evidence.
+
+
+## Independent-build tracking fields
+
+These fields are appended to the CSV and are separate from Spider Web node state.
+
+| Field | Meaning |
+|---|---|
+| build_track | Eligibility assessment state; all imported snapshot rows start `UNASSESSED` |
+| implementation_mode | Default proposal; `CLEAN_ROOM_PREFERRED` does not authorize code use |
+| build_status | Work lifecycle; all rows start `NOT_STARTED` |
+| design_spec_ref | Link to an approved module specification; blank until one exists |
+| source_code_origin | Whether third-party code was imported; initial value `NO_CODE_IMPORTED` is a registry default, not an audit of every repository |
+| license_gate | Rights gate for any proposed code/asset use; initial value `NOT_VERIFIED` |
+| independent_review_status | Review state for TRTT-authored implementation; initially `NOT_REVIEWED` |
+| release_status | Release lifecycle; initially `NOT_RELEASED` |
+| last_build_verified_utc | Date of the last evidence-backed build verification; blank until performed |
+
+Do not treat default values as completed audits. No row is automatically eligible, approved, implemented, verified or released.
