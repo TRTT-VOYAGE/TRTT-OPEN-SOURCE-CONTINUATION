@@ -126,7 +126,7 @@ Selection order: latest repository `updated_at` first; alphabetical name only as
 
 ## Complete Fork inventory
 
-The list below preserves the 332-repository inventory and its current Spider Web node state from Mother v2 #702. A LIVE marker is a lineage-record PR only; WAITING means no Fork node PR has been recorded in this batch.
+The list below preserves the 332-repository inventory and its current Spider Web node state from permanent Mother v3 #703. Historical Mother v2 #702 is retained only as predecessor evidence. A LIVE marker is a lineage-record PR only; WAITING means no Fork node PR has been recorded in this batch.
 
 ### Fork inventory — reconciled against Mother v3 #703
 
@@ -477,7 +477,7 @@ Before any repository-care work, expand the relevant entry with the following fi
 | Date | UTC date of the actual work |
 | Status | **DONE / WAITING / BLOCKED** |
 | Evidence | Branch, commit, PR, checks, and review links |
-| Spider Web | Mother v2 #702 and direct Mother PR link |
+| Spider Web | Permanent Mother v3 #703 and direct Mother PR link; #702 is historical only |
 
 ### Status meanings
 
@@ -488,8 +488,8 @@ Before any repository-care work, expand the relevant entry with the following fi
 
 ## Update protocol
 
-1. Read this charter and current Mother v2 #702 before each new session or promotion.
-2. Reconcile this register against #702; #702 is authoritative if counts differ.
+1. Read this charter and current permanent Mother v3 #703 before each new session or promotion.
+2. Reconcile this register against #703; #703 is authoritative if counts differ. Retain #702 as historical evidence only.
 3. Check for duplicate PRs and current repository state before creating anything.
 4. Work in the Owner's Fork only; keep upstream as reference unless specifically authorized.
 5. Update both this register and the Spider Web ledger with evidence.
