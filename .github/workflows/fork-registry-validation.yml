@@ -5,6 +5,8 @@ on:
       - "data/fork-registry.csv"
       - "scripts/validate_fork_registry.py"
       - "tests/test_fork_registry.py"
+      - "MOTHER-LEDGER.md"
+      - "tests/test_mother_ledger.py"
       - ".github/workflows/fork-registry-validation.yml"
 permissions:
   contents: read
@@ -20,5 +22,7 @@ jobs:
           python-version: "3.12"
       - name: Run registry contract tests
         run: python -m unittest discover -s tests -p "test_fork_registry.py" -v
+      - name: Run permanent Mother ledger contract tests
+        run: python -m unittest discover -s tests -p "test_mother_ledger.py" -v
       - name: Validate registry data
         run: python scripts/validate_fork_registry.py data/fork-registry.csv
