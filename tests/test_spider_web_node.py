@@ -36,6 +36,10 @@ class SpiderWebNodeContractTests(unittest.TestCase):
         errors = validate_document(valid_manifest("TRTT-VOYAGE/other"), "TRTT-VOYAGE/example")
         self.assertTrue(any("node_id" in error for error in errors))
 
+    def test_rejects_malformed_expected_node_id(self):
+        errors = validate_document(valid_manifest(), "not-a-repository-id")
+        self.assertTrue(any("OWNER/REPOSITORY" in error for error in errors))
+
     def test_rejects_runtime_activation(self):
         doc = valid_manifest()
         doc["operating_contract"]["no_runtime_activation"] = False
