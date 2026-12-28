@@ -204,9 +204,9 @@
 - **This Child PR:** 15 additional first-slice records, completing the first 20 identities in the 332-fork denominator.
 - **Total first-slice identities documented:** 20/20 (5 + 15). This is documentation/provenance accounting, not technical integration or code-care completion.
 - **README present:** 15/15 fork + upstream pairs readable.
-- **README byte-identical to upstream:** 9/15. README differs: 6/15; line-level differences have not been attributed and remain NOT TESTED.
+- **README byte-identical to upstream:** 7/15. README differs: 8/15; line-level differences have not been attributed and remain NOT TESTED.
 - **Prominent original-owner attribution at top:** not found in the inspected first 1,200 characters of all 15 fork READMEs. No README was edited.
-- **License file evidence:** 14/15 have a license text file in both fork and upstream; 12 are byte-identical, 1 has a copyright-holder discrepancy (agency-agents), and 1 is multi-component/custom (AFFiNE). Additional custom/BLS terms: akaunting and app-store-compliance require separate compatibility review. `assembly-and-c` has no discovered root license file or metadata and remains BLOCKED.
+- **License file evidence:** 14/15 have a license text file in both fork and upstream; 13 are byte-identical, 1 has a copyright-holder discrepancy (agency-agents), and 1 has no discovered license file or metadata (`assembly-and-c`). Of the identical files, AFFiNE is multi-component/custom, akaunting is Business Source License 1.1, and app-store-compliance is OpenRoots Agent License 2.3; all three remain BLOCKED for reuse until their full terms are reviewed.
 - **No fork was modified; no upstream interaction occurred.**
 - **No repository, folder, file, license or README was deleted or overwritten.**
 - **Admission / care:** all 15 are identity/provenance records only. No one is assigned to a Hub/Team, Kismis or Saffron; no fork is marked code-care complete.
