@@ -4,10 +4,26 @@ import unittest
 
 ARTIFACT = Path(__file__).resolve().parents[1] / "batches" / "BATCH-11-FORKS-201-220.md"
 EXPECTED = [
-    "newspaper-bot-tg", "next.js", "NextChat", "nginx", "nocobase", "node",
-    "octocat.github.io", "odoo", "ollama", "open-design", "openblocks",
-    "openclaw", "opencode", "opencv", "OpenMausBot", "models", "monica",
-    "MoonTV", "n8n", "nanoclaw",
+    "models",
+    "monica",
+    "MoonTV",
+    "n8n",
+    "nanoclaw",
+    "newspaper-bot-tg",
+    "next.js",
+    "NextChat",
+    "nginx",
+    "nocobase",
+    "node",
+    "octocat.github.io",
+    "odoo",
+    "ollama",
+    "open-design",
+    "openblocks",
+    "openclaw",
+    "opencode",
+    "opencv",
+    "OpenMausBot",
 ]
 
 class ForkBatch11Tests(unittest.TestCase):
