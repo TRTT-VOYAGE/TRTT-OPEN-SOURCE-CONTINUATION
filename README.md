@@ -14,7 +14,7 @@
 
 **Current authority:** [Fork Bridge Law](governance/FORK-BRIDGE-LAW.md) · [CORE Mother #682 execution ledger](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682).
 
-The 332 fork candidates form a separate camp, not members of the 104 native repositories, a Hub, a Team, Kismis, or Saffron. Every batch is recorded in a Bridge Child PR of at most 20 forks, including original owner/upstream link, exact license evidence, reason to retain, intended TRTT use, and support-lane reference. **No Bridge record = no active admission.**
+The 332 fork candidates form a separate camp, not members of the 104 native repositories, a Hub, a Team, Kismis, or Saffron. Every batch is recorded in a Bridge Child PR with original owner/upstream link, exact license evidence, reason to retain, intended TRTT use, and support-lane reference. The normal cap is 20; the Owner-approved temporary exception allows up to 56 records only for the two final Wave 1 logical ranges 221–276 and 277–332. Records already merged in 221–260 are counted, not duplicated; the outstanding first-range work is 261–276. After Wave 1 reaches 332/332, the cap returns to 20 unless the Owner rules otherwise. **No Bridge record = no active admission.**
 
 **Upstream is read-only provenance:** no upstream issues, PRs, fixes, branches, commits, maintainer contact, or work. Customize only TRTT-owned forks after license verification. Preserve original license, README, copyright and attribution; put original-owner/upstream attribution at the top of eligible fork READMEs, then a separate TRTT additions/modifications section. Keep code authorship clear. Never delete repositories, folders, files, or original material.
 
