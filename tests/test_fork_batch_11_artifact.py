@@ -4,10 +4,26 @@ import unittest
 
 ARTIFACT = Path(__file__).resolve().parents[1] / "batches" / "BATCH-11-FORKS-201-220.md"
 EXPECTED = [
-    "newspaper-bot-tg", "next.js", "NextChat", "nginx", "nocobase", "node",
-    "octocat.github.io", "odoo", "ollama", "open-design", "openblocks",
-    "openclaw", "opencode", "opencv", "OpenMausBot", "models", "monica",
-    "MoonTV", "n8n", "nanoclaw",
+    "models",
+    "monica",
+    "MoonTV",
+    "n8n",
+    "nanoclaw",
+    "newspaper-bot-tg",
+    "next.js",
+    "NextChat",
+    "nginx",
+    "nocobase",
+    "node",
+    "octocat.github.io",
+    "odoo",
+    "ollama",
+    "open-design",
+    "openblocks",
+    "openclaw",
+    "opencode",
+    "opencv",
+    "OpenMausBot",
 ]
 
 class ForkBatch11Tests(unittest.TestCase):
@@ -18,8 +34,8 @@ class ForkBatch11Tests(unittest.TestCase):
     def test_exact_sequential_twenty(self):
         rows = re.findall(r"^\| (\d{3}) \| \[", self.text, re.MULTILINE)
         self.assertEqual(rows, [f"{n:03d}" for n in range(201, 221)])
-        for name in EXPECTED:
-            self.assertIn(name, self.text)
+        actual_names = re.findall(r"^\| \d{3} \| \[`([^`]+)`\]", self.text, re.MULTILINE)
+        self.assertEqual(actual_names, EXPECTED)
 
     def test_license_deferred_and_readme_counts(self):
         self.assertIn("**17/20**", self.text)
