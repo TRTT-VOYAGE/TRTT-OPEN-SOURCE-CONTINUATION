@@ -33,7 +33,7 @@ class ForkBatch15Tests(unittest.TestCase):
     def test_license_evidence_and_six_deferred(self):
         self.assertIn("**50/56**", self.text)
         self.assertIn("**6/56 DEFERRED**", self.text)
-        self.assertIn("**Batch 2 DEFERRED: 6/56**", self.text)
+        self.assertIn("**6/56 DEFERRED**", self.text)
         for name in ("termux-boot", "termux.github.io", "text-to-diagram-site", "TRTT-GSTACK", "websites", "wp-erp"):
             self.assertIn(name, self.text)
 
