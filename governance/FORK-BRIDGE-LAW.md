@@ -30,7 +30,7 @@ Unknown owner, upstream, or license values remain `NOT VERIFIED`. Missing, uncle
 
 ## 3. Upstream is read-only provenance — no upstream work or contact
 
-The Owner's correction explicitly cancels the former upstream-contribution rule. Prohibited: upstream issue creation/comments; upstream PRs, patches, fixes, branches, commits, discussions, review requests; maintainer contact or permission requests; automated or manual work inside upstream repositories; claims of upstream review, acceptance, or endorsement.
+The Owner's correction explicitly cancels the former upstream-contribution rule. No upstream issue creation or comments. No upstream pull requests, patches, fixes, branches, commits, discussions, or review requests. No upstream maintainer contact or permission requests. No automated or manual work inside upstream repositories. No claims of upstream review, acceptance, or endorsement.
 
 Upstream metadata, README, license, and source links may be inspected only to establish provenance, authorship, and rights. All implementation and customization occurs only in the TRTT-VOYAGE-owned fork, after the license gate passes.
 
