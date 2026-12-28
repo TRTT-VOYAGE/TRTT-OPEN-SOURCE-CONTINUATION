@@ -28,7 +28,7 @@ class ForkBridgeLawTests(unittest.TestCase):
         ):
             self.assertIn(phrase, self.law)
         self.assertIn("temporary exception only for Wave 1 logical ranges 221–276 and 277–332", self.contributing)
-        self.assertIn("Restore the 20-record cap after Wave 1", self.contributing)
+        self.assertIn("At 332/332, the cap returns to 20", self.contributing)
         self.assertIn("temporary 56-record exception", self.workflow)
         self.assertIn("After Wave 1 reaches 332/332", self.readme)
 
