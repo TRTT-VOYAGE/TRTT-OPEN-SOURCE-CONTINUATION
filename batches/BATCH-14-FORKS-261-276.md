@@ -21,7 +21,7 @@
 - **10/16** actual root license documents are present and byte-identical to the canonical source document.
 - **6/16 DEFERRED** for rights evidence: `sentiment-classifier-service`, `skills`, `SmartThingsPublic`, `solid_cable`, `spark`, and `spring-boot`. Metadata alone does not clear these records. No license assumption is made.
 - Santa Tracker and Seeder both return GitHub metadata `NOASSERTION`, but each has an actual root LICENSE document byte-identical to the canonical source. The artifact records file evidence, not an SPDX inference.
-- README comparison: **9 MATCH / 5 DIFFER / 1 UNAVAILABLE** by root README blob SHA. A difference does not establish TRTT authorship.
+- README comparison: **10 MATCH / 5 DIFFER / 1 UNAVAILABLE** by root README blob SHA. A difference does not establish TRTT authorship.
 - Attribution audit: **15/15 available root README files lack both** (a) a prominent original-owner/canonical-upstream attribution block at the top and (b) a distinct TRTT-VOYAGE additions/modifications section. Sherlock has no root README in either fork or canonical source; therefore it is **UNAVAILABLE**, not a pass.
 - No upstream issue, PR, branch, commit, discussion or maintainer contact occurred. No fork/upstream files were modified.
 
