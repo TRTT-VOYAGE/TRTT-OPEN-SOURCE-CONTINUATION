@@ -35,7 +35,7 @@ class ForkBatch14Tests(unittest.TestCase):
         self.assertIn("Mother #682 remains OPEN / DRAFT / UNMERGED", self.text)
 
     def test_per_record_governance_fields(self):
-        for phrase in ["Original owner", "Support lane", "Why retain", "Intended TRTT use", "NOT STARTED; no fork edits", "DEFERRED"]:
+        for phrase in ["Original owner", "Support lane", "Why retain", "Intended TRTT use", "Remaining NOT VERIFIED", "DEFERRED"]:
             self.assertIn(phrase, self.text)
         for name in ["seeder", "sentiment-classifier-service", "skills", "SmartThingsPublic", "spark"]:
             self.assertIn(name, self.text)
