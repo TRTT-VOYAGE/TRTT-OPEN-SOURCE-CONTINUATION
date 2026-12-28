@@ -28,7 +28,7 @@ class ForkBridgeLawTests(unittest.TestCase):
         self.assertIn("Do not create upstream issues", self.contributing)
 
     def test_license_and_attribution(self):
-        for phrase in ("Preserve the original license file", "Preserve the original README body", "original-owner attribution block"):
+        for phrase in ("Preserve the original license file", "Preserve the original README body", "at the very top of the fork readme"):
             self.assertIn(phrase.lower(), self.law.lower())
         self.assertIn("Missing, unclear, incompatible, or unverified license means BLOCKED", self.workflow)
 
