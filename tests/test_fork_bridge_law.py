@@ -18,7 +18,7 @@ class ForkBridgeLawTests(unittest.TestCase):
         cls.workflow = WORKFLOW.read_text(encoding="utf-8")
 
     def test_batch_cap_and_identity_fields(self):
-        self.assertIn("at most **20** distinct forks", self.law)
+        self.assertIn("at most 20 distinct forks", self.law)
         for field in ("original owner", "canonical upstream", "license", "why", "intended", "Team/lane"):
             self.assertIn(field.lower(), self.law.lower())
 
@@ -28,7 +28,7 @@ class ForkBridgeLawTests(unittest.TestCase):
         self.assertIn("Do not create upstream issues", self.contributing)
 
     def test_license_and_attribution(self):
-        for phrase in ("Preserve the original license file", "Preserve the original README body", "original-owner/upstream attribution"):
+        for phrase in ("Preserve the original license file", "Preserve the original README body", "original-owner attribution block"):
             self.assertIn(phrase.lower(), self.law.lower())
         self.assertIn("Missing, unclear, incompatible, or unverified license means BLOCKED", self.workflow)
 
