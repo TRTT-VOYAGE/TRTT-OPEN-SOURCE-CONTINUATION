@@ -2,6 +2,8 @@ name: Fork Registry Integrity
 on:
   pull_request:
     paths:
+      - "batches/**"
+      - "tests/test_fork_batch_06_artifact.py"
       - "data/fork-registry.csv"
       - "scripts/validate_fork_registry.py"
       - "tests/test_fork_registry.py"
@@ -33,5 +35,7 @@ jobs:
         run: python -m unittest discover -s tests -p "test_mother_ledger.py" -v
       - name: Run Fork Bridge Law contract tests
         run: python -m unittest discover -s tests -p "test_fork_bridge_law.py" -v
+      - name: Validate Fork Bridge batch 06 artifact
+        run: python -m unittest discover -s tests -p "test_fork_batch_06_artifact.py" -v
       - name: Validate registry data
         run: python scripts/validate_fork_registry.py data/fork-registry.csv
