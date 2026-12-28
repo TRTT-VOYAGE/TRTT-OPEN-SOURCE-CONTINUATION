@@ -33,7 +33,7 @@ class ForkBatch14Tests(unittest.TestCase):
             self.assertIn(name, self.text)
 
     def test_readme_comparison_and_attribution_gaps(self):
-        self.assertIn("**9 MATCH / 5 DIFFER / 1 UNAVAILABLE**", self.text)
+        self.assertIn("**10 MATCH / 5 DIFFER / 1 UNAVAILABLE**", self.text)
         self.assertIn("**15/15 available root README files lack both**", self.text)
         self.assertIn("no root README in either fork or canonical source", self.text)
 
