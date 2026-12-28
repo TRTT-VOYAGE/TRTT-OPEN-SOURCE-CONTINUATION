@@ -4,6 +4,20 @@
 >
 > This is the operational register for the 332 public Fork repositories. The authoritative Spider Web lineage and LIVE / WAITING / BLOCKED status are maintained in permanent successor [Mother v3 #703](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/703). Historical predecessor [Mother v2 #702](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/702) is retained for audit history. This file is a synchronized project-facing snapshot, not a replacement for #703.
 
+## Current Owner Fork Bridge Law — 2026-12-28
+
+The current rules are in [governance/FORK-BRIDGE-LAW.md](../governance/FORK-BRIDGE-LAW.md). This Owner amendment supersedes earlier conflicting wording in this ledger.
+
+- 332 fork candidates are a separate camp, not members of the 104 native repositories, any Hub/Team, Kismis, or Saffron.
+- Every batch is a Bridge Child PR with at most 20 forks and Parent CORE Mother #682.
+- Required fields: fork name, verified original owner/upstream link, exact license evidence, reason to retain, intended TRTT use, support-team/lane reference only, README attribution, care/change status.
+- No Bridge record = no active admission. Unknown values stay NOT VERIFIED; missing/unclear license = BLOCKED.
+- Upstream is read-only provenance. No upstream issues, PRs, fixes, branches, commits, discussions, maintainer contact, or other upstream work.
+- Preserve original license, README body, copyright and contributor attribution. Add prominent original-owner/upstream attribution at the top of eligible fork READMEs; place a separate TRTT additions/modifications section below. Keep code authorship distinguishable.
+- No repository, folder, file, license, README content, or historical record deletion.
+- DIAMOND KING may merge eligible non-Mother Child PRs under the Owner's explicit delegation after all platform gates pass. Every squash merge requires the exact 🔥🦅👑💎🤖🦅🔥 first-line stamp and Co-authored-by trailer, followed by commit read-back.
+- Each merged batch receives a concise accounting comment in CORE Mother #682 with PR number/link and next seed. Mother #682 remains Owner-only.
+
 ## Governing charter
 
 ## 📜 Continuation Charter — রাজার জন্য
@@ -66,9 +80,9 @@ TRTT-OPEN-SOURCE-CONTINUATION হইলো
 - Entries marked **FORK / LIVE** mean a documentation-only Fork node PR exists and is OPEN. They do **not** mean the repository has received code improvements, passed tests, or been deployed.
 - Entries marked **FORK / WAITING** have not yet been onboarded. Entries marked **FORK / BLOCKED** are excluded from promotion until their license or permission is verified. Do not start care work until the Spider Web completion gate is explicitly verified.
 - Every future care task must be audited for license, attribution, repository rules, and duplicate work first. Missing or unclear license means **BLOCKED**; do not modify code.
-- Work only in the TRTT-VOYAGE-owned Fork. Do not open an upstream PR unless the Owner explicitly authorizes that exact upstream action.
+- Work only in the TRTT-VOYAGE-owned Fork. Upstream is read-only provenance; no upstream issue, PR, fix, branch, commit, discussion, maintainer contact, or other work is permitted.
 - Record each change, reason, date, evidence, and outcome. Never claim a test or deployment that was not actually verified.
-- **Merge authority:** Owner only. AI may prepare PRs and evidence; it must not merge.
+- **Merge authority:** DIAMOND KING may merge eligible non-Mother Child PRs under the 2026-12-28 Owner delegation after all platform-enforced checks, reviews, permissions, and rights gates pass. Mother #682 remains Owner-only.
 
 ## Snapshot summary
 

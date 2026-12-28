@@ -23,8 +23,8 @@ The merged Registry foundation (#16) remains the canonical main-branch registry 
 3. After the 104 scope is verified complete, process eligible Fork repositories in evidence-backed batches.
 4. Each repository/work unit receives its own Child PR. No bulk PR pretending to be many independent reviews.
 5. Keep provenance, upstream authorship, license obligations, and original notices intact.
-6. No upstream repository changes without separate, exact Owner authorization.
-7. Human Owner alone decides and performs merges. AI must never merge.
+6. Upstream is read-only provenance. No upstream issue, PR, fix, branch, commit, discussion, maintainer contact, or other upstream work.
+7. DIAMOND KING may merge eligible non-Mother Bridge Child PRs under the Owner's 2026-12-28 delegation after all platform-enforced checks, reviews, permissions, and license/security gates pass. CORE Mother #682 remains Owner-only.
 
 ## 3. Permanent records
 
@@ -60,7 +60,7 @@ Independent Build means TRTT creates its own layer while respecting upstream pro
 - Spider Web Mother v3 #703 must remain **OPEN / UNMERGED**.
 - A Mother PR is a long-lived index and evidence ledger, not a merge target.
 - Child PRs are reviewed one unit at a time; no bulk merge.
-- AI may discover, verify, document, prepare, and review. AI never merges.
+- DIAMOND KING may inspect, document, prepare, validate, repair, and merge eligible non-Mother Bridge Child PRs under the Owner's explicit delegation; never self-approve or bypass GitHub-enforced controls. CORE Mother #682 remains Owner-only.
 - If a source or state cannot be checked, record **NOT VERIFIED** and stop short of a claim.
 
 ## 6. Initial checkpoint

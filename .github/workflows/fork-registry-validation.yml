@@ -7,6 +7,13 @@ on:
       - "tests/test_fork_registry.py"
       - "MOTHER-LEDGER.md"
       - "tests/test_mother_ledger.py"
+      - "tests/test_fork_bridge_law.py"
+      - "governance/FORK-BRIDGE-LAW.md"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "docs/BLUEPRINT.md"
+      - "docs/WORKFLOW.md"
+      - "docs/FORK-LEDGER.md"
       - ".github/workflows/fork-registry-validation.yml"
 permissions:
   contents: read
