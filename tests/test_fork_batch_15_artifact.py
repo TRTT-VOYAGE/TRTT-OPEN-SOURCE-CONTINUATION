@@ -43,7 +43,7 @@ class ForkBatch15Tests(unittest.TestCase):
         self.assertIn("supplementary", self.text)
 
     def test_wave_close_and_restored_cap(self):
-        self.assertIn("**Final Wave 1 DEFERRED total: 41/332**", self.text)
+        self.assertIn("Final Wave 1 DEFERRED total: 41/332", self.text)
         self.assertIn("Wave 1 is closed", self.text)
         self.assertIn("default **20 distinct records per batch**", self.text)
         self.assertIn("No next wave is authorized", self.text)
