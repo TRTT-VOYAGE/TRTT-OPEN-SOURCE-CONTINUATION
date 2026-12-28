@@ -34,7 +34,7 @@ class ForkBatch11Tests(unittest.TestCase):
     def test_exact_sequential_twenty(self):
         rows = re.findall(r"^\| (\d{3}) \| \[", self.text, re.MULTILINE)
         self.assertEqual(rows, [f"{n:03d}" for n in range(201, 221)])
-        actual_names = re.findall(r"^\\| \\d{3} \\| \\[`([^`]+)`\\]", self.text, re.MULTILINE)
+        actual_names = re.findall(r"^\| \d{3} \| \[`([^`]+)`\]", self.text, re.MULTILINE)
         self.assertEqual(actual_names, EXPECTED)
 
     def test_license_deferred_and_readme_counts(self):
