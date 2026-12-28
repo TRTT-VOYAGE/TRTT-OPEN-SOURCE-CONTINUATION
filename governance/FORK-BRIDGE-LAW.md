@@ -13,7 +13,7 @@ The 332 fork candidates form a separate Fork camp. A fork is not admitted to the
 
 ## 2. Bridge admission — no record, no admission
 
-Every fork must first receive an evidence-backed record in this Bridge repository through a Child PR. The standing limit is **at most 20 distinct forks per batch**. Owner-approved temporary exception for the final two logical segments of Fork Bridge Wave 1 only: segment **221–276** (56 records) and segment **277–332** (56 records) may each contain up to 56 distinct records. This is a bounded exception, not a general cap change. Records already admitted by earlier merged Child PRs are counted as completed within their logical segment and must not be duplicated; specifically, records 221–260 remain valid through merged Child PRs #34 and #35, so the remaining work for segment 221–276 is records 261–276 only. Once records 332/332 are reconciled and Wave 1 is closed, the batch limit automatically returns to **20** unless the Owner issues a new ruling.
+Every fork must first receive an evidence-backed record in this Bridge repository through a Child PR. The standing limit is **at most 20 distinct forks per batch**. The Owner-approved temporary exception for Wave 1 logical ranges 221–276 and 277–332 has now expired: Wave 1 is closed at **332/332**. No active 56-record exception remains. The default 20-record cap is in force for all future waves and batches unless the Owner issues a new ruling. Historical merged records and their evidence remain preserved and are not duplicated.
 
 Every fork record must include:
 1. Exact TRTT-VOYAGE fork repository name and URL.
@@ -55,7 +55,7 @@ Before customization: re-fetch fork metadata and verify `fork=true`, owner `TRTT
 
 ## 6. Batch and Child PR accounting
 
-- Default: one Bridge Child PR records no more than 20 forks. Temporary Wave 1 exception: only the two logical segments 221–276 and 277–332 may contain up to 56 records each. Previously merged records inside a segment are counted, not repeated; the outstanding portion of 221–276 is 261–276 because 221–260 were already merged in Child PRs #34 and #35. At Wave 1 completion (332/332), the 20-record default resumes automatically unless the Owner issues a new ruling.
+- Default and current limit: one Bridge Child PR records no more than **20 distinct forks**. The Wave 1 temporary exception for logical ranges 221–276 and 277–332 is expired because Wave 1 reached **332/332** and is closed. No active 56-record exception remains. The 20-record cap applies to all future work unless the Owner issues a new ruling.
 - Each Child PR links Parent [CORE Mother #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682), names batch/range, evidence, blockers, and a **NEXT SEED** (next task, target repository, reason).
 - After actual merge, read back the merge commit and exact stamp/trailer. Only then open the next same-wave batch Child PR.
 - After every batch, post one concise accounting comment to CORE Mother #682 with Bridge PR number/link, verified count, blocked/unknown count, result, and next seed. Mother #682 is the execution ledger; the assistant never merges or closes it.
