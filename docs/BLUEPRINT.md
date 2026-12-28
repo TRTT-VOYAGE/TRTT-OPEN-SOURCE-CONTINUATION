@@ -1,114 +1,34 @@
-# Open Source Contribution Hub — Blueprint
+# Open Source Continuation — Fork Bridge Blueprint
 
-**Repository:** `TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION`  
+**Repository:** `TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION`  
 **Owner:** Abu Taher / TRTT-VOYAGE  
 **Delivery model:** Human-led, AI-assisted, GitHub-evidenced  
-**Status:** Blueprint recorded; implementation is scoped to this repository only.
+**Current law:** [Owner Fork Bridge Law](../governance/FORK-BRIDGE-LAW.md) — 2026-12-28
 
 ## 1. Outcome
-
-Create a lightweight, auditable workspace for discovering, evaluating, preparing, submitting, and tracking respectful contributions to third-party public repositories.
-
-This repository is an operations and evidence hub. It is not a mirror of upstream source code, a bulk crawler, a fork farm, or an automatic PR sender.
+Maintain an auditable, respectful continuation workspace for the 332 public TRTT-VOYAGE-owned fork candidates. The Fork camp is separate from the 104 native repositories and does not occupy Hub/Team positions or enter Kismis/Saffron cohorts.
 
 ## 2. Scope
+- Record each fork through Bridge Child PR batches of at most 20.
+- Capture exact fork identity, original owner, canonical upstream, license evidence, reason to retain, intended TRTT-side use, support-lane reference, README attribution, and care history.
+- Verify licenses and provenance before local fork customization.
+- Preserve original licenses, README content, copyright notices, and upstream authorship.
+- Clearly separate TRTT-authored additions from upstream-origin code.
+- Record batch outcomes in CORE Mother #682.
 
-- Maintain a public-repository contribution queue and an append-only contribution ledger.
-- Record upstream repository identity, issue/PR links, license status, maintainer guidance, intended change, branch, checks, PR state, and follow-up.
-- Provide repeatable audit, contribution-plan, and PR-evidence templates.
-- Define a safe GitOps workflow and truthful status vocabulary.
-- Keep owner review and merge authority explicit.
+Out of scope: upstream issues/comments/PRs/patches/fixes/branches/commits/discussions/maintainer contact; adding forks to native repositories, Hubs, Teams, Kismis, or Saffron; deleting repositories, folders, files, licenses, README content, or historical records; treating a Bridge record as proof of integration or license permission.
 
-Out of scope:
-- Writing to third-party repositories without separate repository-specific authorization.
-- Merging, self-approving, force-pushing, deleting branches, or changing upstream settings.
-- Copying upstream code into this hub or claiming public visibility grants reuse rights.
-- Storing credentials, private data, or confidential maintainer communications.
-- Automated crawling or mass issue/PR creation.
+## 3. Record model
+Each fork record includes exact TRTT fork name/URL; verified original owner and canonical upstream URL; exact license and evidence/status; reason to retain; intended TRTT use; supporting Team/lane or UNASSIGNED (reference only); README attribution and local change summary; care status, changed paths, commit/PR links, tests, and evidence timestamp. Unknowns remain NOT VERIFIED.
 
-## 3. Repository layout
+## 4. Batch protocol
+One Bridge Child PR contains at most 20 distinct fork records. The 332 baseline is planned as 16 batches of 20 and a final batch of 12, subject to re-verification. Every PR links Parent CORE Mother #682, includes a same-wave NEXT SEED, and receives a concise Mother #682 accounting comment after merge. Continue only after actual merge and merge-commit read-back; stop after five consecutive Child PR tasks or a wave boundary.
 
-```text
-.
-├── README.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── contribution-intake.yml
-│   │   └── config.yml
-│   └── PULL_REQUEST_TEMPLATE.md
-├── docs/
-│   ├── BLUEPRINT.md
-│   ├── WORKFLOW.md
-│   └── CONTRIBUTION-LEDGER.md
-└── templates/
-    ├── REPOSITORY-AUDIT.md
-    ├── CONTRIBUTION-PLAN.md
-    └── PR-EVIDENCE.md
-```
+## 5. Upstream and attribution boundaries
+Upstream repositories are read-only provenance references. No upstream interaction or contribution is permitted. All permitted customization happens only inside the TRTT-VOYAGE-owned fork after the license gate passes. Preserve the upstream license, README body, copyright and contributor notices. Add a prominent original-owner/upstream attribution block at the top of eligible fork READMEs; below it, place a clearly separate TRTT-VOYAGE additions/modifications section. Keep original code and TRTT-authored code distinguishable. Missing or unclear license means BLOCKED.
 
-## 4. Data model
+## 6. GitOps lifecycle
+`INVENTORY → VERIFY IDENTITY/UPSTREAM/OWNER → VERIFY LICENSE → BRIDGE CHILD PR (≤20) → MOTHER #682 ACCOUNTING → LOCAL FORK CARE → TEST → READ-BACK → ELIGIBLE MERGE`. No upstream action is part of this lifecycle.
 
-Each contribution record should capture:
-
-- Stable local ID.
-- Upstream owner/repository and canonical URL.
-- Repository visibility and default branch as last checked.
-- License identifier and evidence URL; use **BLOCKED — LICENSE UNVERIFIED** when unclear or absent.
-- Upstream contribution instructions and relevant issue/discussion.
-- Problem statement, smallest useful change, acceptance criteria, and affected paths.
-- Authorization state for the specific upstream repository.
-- Fork/branch/commit/PR links where applicable.
-- Exact checks run and outcomes; distinguish local/static checks from upstream CI.
-- Maintainer response, merge/rejection/closure state, and next follow-up.
-
-Do not store access tokens, secrets, private personal data, or private repository metadata.
-
-## 5. GitOps lifecycle
-
-`INTAKE → UPSTREAM AUDIT → LICENSE & POLICY GATE → CONTRIBUTION BLUEPRINT → OWNER AUTHORIZATION → FORK/FEATURE BRANCH → IMPLEMENT → TEST → DIFF & READ-BACK → PR → MAINTAINER REVIEW → OUTCOME RECORD`
-
-A task stops at the earliest unmet gate. An issue being open does not prove that a change is wanted. A public repository does not automatically grant permission to reuse its code. A PR is not merged work; a merge is not proof of production behavior.
-
-## 6. Status vocabulary
-
-- **PASS:** the named check ran and evidence was inspected.
-- **FAIL:** the named check ran and failed.
-- **NOT TESTED:** the check was not run.
-- **NOT VERIFIED:** evidence is unavailable or insufficient.
-- **BLOCKED:** a named dependency, license, policy, permission, or decision prevents progress.
-- **TODO:** work remains.
-- **WAITING FOR OWNER:** an explicit owner decision is required.
-- **WAITING FOR MAINTAINER:** upstream review or clarification is pending.
-
-## 7. Security, privacy, and licensing
-
-- Use least privilege and approved GitHub authentication; never place tokens in files, issues, commits, or chat.
-- Use synthetic data in examples and tests.
-- Check upstream license, contribution guide, code of conduct, security policy, and issue/PR state before proposing implementation.
-- If no license or unclear reuse permission exists, do not copy, modify, or submit derivative code; ask the maintainer or choose a documentation-only action that is clearly permitted.
-- Preserve copyright notices and attribution. Do not claim upstream work as original TRTT-VOYAGE work.
-- This hub's own repository license is currently **NOT SET**. This blueprint does not grant a license or authorize third-party reuse of hub contents.
-
-## 8. Acceptance criteria
-
-- The README explains purpose, boundaries, workflow, and truthful status.
-- Contribution guidance describes upstream audit, licensing, respectful communication, branch/PR rules, and owner approval.
-- Issue and PR templates collect enough evidence without requesting secrets.
-- Audit, plan, and evidence templates are reusable and consistent.
-- The ledger is append-only in practice: update records with dated events; do not erase history to make outcomes look better.
-- All changed files are read back from GitHub and the PR diff is inspected.
-- No third-party repository is modified as part of this hub setup.
-
-## 9. Rollback and change safety
-
-All work is isolated on `feat/open-source-gitops-hub`. If review finds a problem, revise or close the PR; do not merge. No default-branch changes, branch deletion, repository-setting changes, or upstream modifications are part of this delivery.
-
-## 10. Verification plan
-
-- Check Markdown structure and links by static inspection.
-- Check YAML front matter/schema visually for the GitHub issue form.
-- Read back every created/updated file from the feature branch.
-- Inspect branch diff against `main`.
-- Report remote CI as **NOT TESTED** unless a workflow actually runs and its result is inspected.
+## 7. Acceptance and safety
+The README links this law; each batch contains at most 20 evidence-backed records; unknowns remain unknown; original license/README/attribution are preserved; no upstream interaction occurs; no repository/folder/file is deleted; all changed files are read back; merged batches are summarized in CORE Mother #682. Public visibility and attribution do not grant license rights. This blueprint is operational policy, not legal advice.

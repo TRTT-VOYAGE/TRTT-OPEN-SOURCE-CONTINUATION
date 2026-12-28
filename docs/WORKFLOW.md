@@ -1,64 +1,21 @@
-# GitOps Workflow
+# Fork Bridge Workflow
 
-## Lifecycle
+Current authority: [Owner Fork Bridge Law](../governance/FORK-BRIDGE-LAW.md).
 
-### 1. Intake
-Create a candidate record with the upstream URL, problem statement, why it matters, and the expected benefit. Do not create public issues on an upstream project merely to reserve work.
+## 1. Inventory and identity
+Select up to 20 distinct TRTT-VOYAGE-owned forks. Re-fetch each fork's metadata and verify fork=true, owner, canonical parent/upstream, default branch, visibility, archived state, and current HEAD. Do not rely on stale snapshots.
 
-### 2. Repository audit
-Inspect the canonical repository, default branch, recent activity, README, contribution instructions, security policy, Code of Conduct, license, tests, existing issues, and open PRs. Record the date and evidence links.
+## 2. License gate
+Read GitHub license metadata and the actual upstream license file. Record exact SPDX identifier and evidence URL where available. Missing, unclear, incompatible, or unverified license means BLOCKED for code reuse or modification. Public visibility and attribution do not grant rights.
 
-### 3. License and policy gate
-- **PASS:** license and project rules permit the intended contribution.
-- **BLOCKED:** license is missing/unclear, terms conflict, or intended reuse is not permitted.
-- Ask the maintainer for clarification when appropriate. Do not treat silence as permission.
+## 3. Bridge admission
+Before care work, add each fork to a Bridge Child PR with fork name/URL, original owner/upstream link, exact license/evidence/status, reason to retain, intended TRTT use, supporting Team/lane or UNASSIGNED (reference only; no membership), README attribution status, and care status. Link Parent CORE Mother #682 and include a same-wave NEXT SEED. Maximum 20 records per PR.
 
-### 4. Evidence freshness gate
-An audit is a dated snapshot, not permanent permission. Before any upstream branch, commit, or PR is created or updated:
+## 4. Local fork customization only
+No upstream issues, comments, PRs, patches, fixes, branches, commits, discussions, maintainer contact, or other work. Upstream is read-only provenance. After the license gate passes, make changes only in the TRTT-VOYAGE-owned fork. Preserve its original license and README content. Add original-owner/upstream attribution at the top of README; below it, clearly separate TRTT-VOYAGE additions/modifications. Keep code authorship distinguishable. Never delete repositories, folders, files, licenses, or original content.
 
-- Re-check repository identity, visibility, archive status, default branch, and current HEAD commit.
-- Re-open the current license, contribution guide, Code of Conduct, and security policy; record missing files explicitly.
-- Search current issues and PRs for overlap with the exact proposed change.
-- Refresh the audit timestamp and source links. If any policy, maintainer instruction, branch, or relevant issue/PR changed, reassess the plan before proceeding.
-- If the audit is more than 30 days old when work is proposed, mark it **STALE — RECHECK REQUIRED** until refreshed.
-- If current evidence cannot be obtained, stop and mark **NOT VERIFIED** or **BLOCKED** rather than relying on stale assumptions.
-
-### 5. Contribution blueprint
-Define the smallest useful change, affected files, acceptance criteria, tests, risks, rollback, and maintainer expectations. Prefer a documentation or test contribution when it is independently useful and permitted.
-
-### 6. Owner authorization
-Obtain explicit authorization for the exact upstream repository and task before making upstream changes. Authorization for this hub does not grant blanket access to third-party repositories.
-
-### 7. Branch and implementation
-Use the upstream project's required fork/branch model. Use a descriptive branch name. Never push directly to an upstream default branch. Preserve history and unrelated work.
-
-### 8. Verification
-Run only relevant checks that are available and permitted. Record exact commands, outputs, environment limitations, and CI links. Distinguish:
-- Static inspection
-- Local tests
-- Upstream CI
-- Maintainer review
-- Merge state
-- Live/production behavior
-
-### 9. Pull request
-Submit one focused PR with context, issue links, change summary, checks, limitations, and attribution. Respect templates and review etiquette. Do not self-approve or merge.
-
-### 10. Follow-up and ledger
-Record maintainer feedback, requested changes, final state, and next action with dates. Keep prior events visible; do not erase history to make a result look successful.
+## 5. Verification and accounting
+Run relevant local tests and available exact-head CI. Record actual outcomes, changed paths, commit SHA, PR link, and untested checks. A fork is not admitted to active care until its Bridge record is merged and read back. After each merged batch, post a concise accounting comment to CORE Mother #682 with Bridge PR number/link, verified count, blocked/unknown count, result, and next seed. Never merge Mother #682.
 
 ## Stop conditions
-
-Stop and mark BLOCKED when:
-- The license or permission to create a derivative work is unclear.
-- Repository ownership or canonical upstream is uncertain.
-- A maintainer explicitly rejects the proposed scope.
-- Required credentials, permissions, or test infrastructure are unavailable.
-- The task risks exposing secrets, private data, or unpatched vulnerabilities.
-- The requested change would violate upstream contribution rules.
-
-Stop and mark NOT VERIFIED when current policy or overlap evidence cannot be re-fetched.
-
-## Status vocabulary
-
-Use the definitions in the README. A successful API write is not a test. An open PR is not a merged contribution. A merged PR is not proof of production behavior.
+Mark BLOCKED when license is missing/unclear/incompatible, canonical upstream/original owner cannot be verified, fork is archived/inaccessible/not TRTT-owned, provenance is unclear, or a proposed change would remove/obscure original notices or README content. No upstream interaction is ever part of this workflow.

@@ -26,9 +26,10 @@ class MotherLedgerContractTests(unittest.TestCase):
         self.assertLess(scope, fork)
 
     def test_owner_controls_merges_and_upstream_changes(self):
-        self.assertIn("Human Owner alone decides and performs merges", self.text)
-        self.assertIn("AI must never merge", self.text)
-        self.assertIn("No upstream repository changes without separate, exact Owner authorization", self.text)
+        self.assertIn("DIAMOND KING may merge eligible non-Mother Bridge Child PRs", self.text)
+        self.assertIn("CORE Mother #682 remains Owner-only", self.text)
+        self.assertIn("Upstream is read-only provenance", self.text)
+        self.assertIn("No upstream issue, PR, fix, branch, commit, discussion, maintainer contact", self.text)
 
     def test_uncertain_states_are_not_inferred(self):
         for state in ("VERIFIED", "NOT VERIFIED", "WAITING", "BLOCKED", "OWNER DECISION REQUIRED"):

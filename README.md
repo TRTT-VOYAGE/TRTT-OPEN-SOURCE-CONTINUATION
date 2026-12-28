@@ -10,6 +10,17 @@
 
 </div>
 
+## 🔥🦅👑💎🤖🦅🔥 Owner Fork Bridge Law — 2026-12-28
+
+**Current authority:** [Fork Bridge Law](governance/FORK-BRIDGE-LAW.md) · [CORE Mother #682 execution ledger](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682).
+
+The 332 fork candidates form a separate camp, not members of the 104 native repositories, a Hub, a Team, Kismis, or Saffron. Every batch is recorded in a Bridge Child PR of at most 20 forks, including original owner/upstream link, exact license evidence, reason to retain, intended TRTT use, and support-lane reference. **No Bridge record = no active admission.**
+
+**Upstream is read-only provenance:** no upstream issues, PRs, fixes, branches, commits, maintainer contact, or work. Customize only TRTT-owned forks after license verification. Preserve original license, README, copyright and attribution; put original-owner/upstream attribution at the top of eligible fork READMEs, then a separate TRTT additions/modifications section. Keep code authorship clear. Never delete repositories, folders, files, or original material.
+
+Each Bridge Child PR links Parent CORE Mother #682, carries a same-wave NEXT SEED, and receives a concise accounting comment in Mother #682 after merge. Squash merges require the 🔥🦅👑💎🤖🦅🔥 first-line stamp and exact Co-authored-by trailer; verify both from the resulting commit.
+
+
 ## 01 — Mission
 
 This is the Fork Registry Control Center for TRTT-VOYAGE. It records each owner-held fork's identity, original source, original owner, license evidence, Spider Web lineage, node PR, care history, and verification state. It is an evidence hub—not a source-code mirror, license grant, automatic synchronizer, or proof that every fork is safe to modify.
@@ -62,12 +73,12 @@ FORK REGISTRY CONTROL CENTER
         │
         ▼
 TRTT-VOYAGE-owned forks (only after gates and Owner authorization)
-        └── upstream PR only with separate explicit authorization
+        └── upstream is read-only provenance; no upstream issue, PR, fix, branch, commit or contact
 ```
 
 ## 06 — Non-negotiable safeguards
 
-- Human Owner has final review and merge authority. **AI never merges any PR.**
+- Human Owner retains final authority. DIAMOND KING may merge eligible non-Mother Bridge Child PRs under the 2026-12-28 delegation after all GitHub-enforced checks and reviews pass.
 - Mother v3 #703 remains OPEN / UNMERGED; do not merge or close it.
 - Do not touch the 33 HOLD / WAITING records or 13 BLOCKED records without explicit Owner authorization and verified evidence.
 - Work only in an authorized TRTT-VOYAGE-owned fork. No upstream change without separate exact authorization.
@@ -78,7 +89,7 @@ TRTT-VOYAGE-owned forks (only after gates and Owner authorization)
 
 ## 07 — Operating lifecycle
 
-`DISCOVER → IDENTIFY → VERIFY UPSTREAM → LICENSE/POLICY GATE → RECORD LINEAGE → OWNER REVIEW → AUTHORIZED CARE → TEST → PR → MAINTAINER OUTCOME → APPEND HISTORY`
+`IDENTIFY FORK → VERIFY ORIGINAL OWNER/UPSTREAM/LICENSE → BRIDGE CHILD PR (≤20) → LICENSE GATE → LOCAL FORK CARE → TEST → BRIDGE ACCOUNTING → MOTHER #682`
 
 The validator checks CSV structure and internal consistency only. It cannot certify license rights, live GitHub state, tests, runtime, or deployment.
 
@@ -103,7 +114,7 @@ The CSV now includes independent-build tracking columns. All existing records st
 
 ## Owner decision — Independent Software Ecosystem
 
-Abu Taher has approved the Independent Build direction and its binding safeguards. See [Owner Decision](docs/OWNER-DECISION-INDEPENDENT-ECOSYSTEM.md). Every registry row carries the five canonical dimensions: `UPSTREAM_REFERENCE`, `LICENSE_REVIEW`, `INDEPENDENT_BUILD`, `CHILD_PR`, and `LIVE_STATUS`. Historical records are preserved; unknowns remain unknown; one Child PR per unit of work; human owner only merges.
+Abu Taher has approved the Independent Build direction and its binding safeguards. See [Owner Decision](docs/OWNER-DECISION-INDEPENDENT-ECOSYSTEM.md). Every registry row carries the five canonical dimensions: `UPSTREAM_REFERENCE`, `LICENSE_REVIEW`, `INDEPENDENT_BUILD`, `CHILD_PR`, and `LIVE_STATUS`. Historical records are preserved; unknowns remain unknown; one Child PR per unit of work; DIAMOND KING may merge eligible non-Mother Child PRs under the Owner's explicit delegation; GitHub-enforced reviews and checks remain mandatory.
 
 ## TRTT VOYAGE — Governance & Operations Directory
 
@@ -116,4 +127,4 @@ This directory connects the Owner profile, governance source, orchestration core
 - **Repository discovery and Spider Web:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY)
 - **Open-source continuation and independent builds:** [TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION](https://github.com/TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION)
 
-**Operating boundary:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING. Draft-only work; every test result must be evidenced. Untested checks stay NOT TESTED. Only the human Owner may merge.
+**Operating boundary:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING. Draft-only work; every test result must be evidenced. Untested checks stay NOT TESTED. DIAMOND KING may merge eligible non-Mother Child PRs under the Owner's explicit delegation after all platform gates pass; Mother #682 remains Owner-only.

@@ -1,57 +1,30 @@
-# Contributing to this Hub
+# Contributing to the Fork Bridge
 
-Thanks for helping improve the Open Source Contribution workspace.
+Read the [Owner Fork Bridge Law](governance/FORK-BRIDGE-LAW.md) before any fork record or care task. It supersedes older upstream-contribution wording.
 
-## Before changing this repository
+## Scope and separation
+- Work only in a TRTT-VOYAGE-owned fork or this Bridge repository.
+- Forks remain a separate camp; they do not join the 104 native repositories, a Hub, a Team, Kismis, or Saffron.
+- Record every fork in a Bridge Child PR of at most 20 distinct forks before starting care work.
+- Each record identifies the original owner, canonical upstream, exact license evidence, reason to retain, intended TRTT use, and support-lane reference only (not membership).
 
-1. Read the [README](README.md), [Blueprint](docs/BLUEPRINT.md), [Workflow](docs/WORKFLOW.md), and [Security Policy](SECURITY.md).
-2. Open or locate the relevant issue/task and check for duplicate work.
-3. Keep the change focused on this hub's purpose.
-4. Use a feature branch; do not push directly to `main`.
-5. Add evidence and update the contribution ledger when the change affects tracked work.
+## Upstream boundary
+Upstream is read-only provenance. Do not create upstream issues, comments, pull requests, patches, fixes, branches, commits, discussions, or maintainer requests. Do not contact upstream maintainers or perform work inside upstream repositories.
 
-## Before contributing to an upstream repository
+## License, README, and authorship
+- Verify the exact license and actual license file before copying, modifying, or redistributing upstream-origin material. Missing, unclear, or incompatible license means BLOCKED.
+- Preserve the original license file, README body, copyright notices, and contributor attribution.
+- On eligible forks, add a prominent original-owner/upstream attribution block at the top of README. Below it, add a separate TRTT-VOYAGE additions/modifications section.
+- Keep original upstream code distinct from TRTT-authored additions. Never claim upstream code as TRTT's own.
+- Do not delete repositories, folders, files, or original material.
 
-Complete the repository audit and contribution plan first, then record the exact Owner decision using the [Upstream Authorization Record](templates/UPSTREAM-AUTHORIZATION-RECORD.md):
+## Pull requests and checks
+- Use feature branches; never write directly to a default branch.
+- One coherent batch per Bridge Child PR, at most 20 fork records.
+- Every Child PR links Parent CORE Mother #682, states evidence and blockers, and includes a NEXT SEED.
+- Run `git diff --check`, relevant repository tests, and applicable workflows. Report only checks actually run.
+- DIAMOND KING may merge eligible non-Mother Child PRs under the Owner's explicit delegation after exact-head checks, platform-enforced reviews, permissions, and license/security gates pass. Never self-approve or bypass protections.
+- Every squash merge starts with `🔥🦅👑💎🤖🦅🔥 Fork Bridge — [task]` and ends with the exact trailer `Co-authored-by: Abu Taher <112194363+TRTT-VOYAGE@users.noreply.github.com>`. Read back and verify both.
 
-- Verify the canonical repository and default branch.
-- Read its README, CONTRIBUTING guide, Code of Conduct, SECURITY policy, and issue/PR templates where present.
-- Verify the license and whether the proposed contribution is permitted.
-- Search for existing issues, discussions, and open/closed PRs to avoid duplication.
-- Confirm that the proposed task is wanted or appropriately scoped by maintainers.
-- Obtain explicit Owner authorization for the specific upstream repository and task.
-- Follow the upstream project's own branch, test, formatting, and review requirements.
-
-**No license or unclear reuse rights means BLOCKED.** Do not copy, modify, or submit derivative upstream code until the permission question is resolved. Public visibility alone is not a license.
-
-## Lightweight local preflight
-
-Before opening a Pull Request, run these checks from the repository root:
-
-```bash
-git diff --check
-git status --short
-```
-
-Review the complete diff after the checks. `git diff --check` catches whitespace errors; it does not replace project tests, license review, or maintainer approval.
-
-## Pull request standard
-
-Every PR should explain:
-
-- Why the change is useful and in scope.
-- Which files or behavior changed.
-- Exact checks that were run and their outcomes.
-- Checks not run and why.
-- Risks, limitations, and follow-up work.
-- Relevant upstream issue or discussion, if applicable.
-
-Keep one coherent PR per coordinated task. Do not claim tests passed unless the output was actually inspected.
-
-## Review and merge
-
-Maintainers decide whether upstream contributions are accepted. For this hub, Abu Taher is the human Owner and final reviewer. AI may prepare changes and evidence but must not self-approve or merge.
-
-## Respect and attribution
-
-Be kind, concise, and specific. Preserve upstream copyright notices, licenses, and contributor attribution. Never misrepresent authorship or imply endorsement by an upstream maintainer.
+## Evidence
+Use PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED accurately. A Bridge record is not proof of runtime integration, code quality, deployment, or upstream endorsement.
