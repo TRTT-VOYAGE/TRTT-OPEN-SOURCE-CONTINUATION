@@ -35,7 +35,7 @@ class ForkBatch11Tests(unittest.TestCase):
 
     def test_no_reuse_or_attribution_claim(self):
         self.assertIn("No code is approved for reuse", self.text)
-        self.assertIn("20/20** lack a TRTT additions/modifications section", self.text)
+        self.assertIn("**19/19** available fork READMEs lack", self.text)
 
 if __name__ == "__main__":
     unittest.main()
