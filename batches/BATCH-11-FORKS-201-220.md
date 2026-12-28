@@ -19,7 +19,7 @@
 - `odoo` metadata is NOASSERTION, but root LICENSE text is identical and identifies LGPL-3.0; component/add-on scope still requires file-level review.
 - `models` metadata is NOASSERTION; LICENSE includes Google terms and directory-specific licensing. Per-directory license review remains necessary.
 - README: **12 MATCH / 7 DIFFER / 1 UNAVAILABLE** by full-text byte equality. Difference does not establish TRTT authorship. Line-level authorship/delta review is NOT TESTED.
-- **20/20** fork READMEs with an available README lack the required prominent original-owner/upstream/respect attribution block in the first 1,200 characters; **20/20** lack a TRTT additions/modifications section. `octocat.github.io` has no root README to assess.
+- **19/19** available fork READMEs lack the required prominent original-owner/upstream/respect attribution block in the first 1,200 characters and **19/19** lack a TRTT additions/modifications section. `octocat.github.io` has no root README to assess.
 - All entries remain in the separate Fork camp, support lane `UNASSIGNED` (reference only; no Hub/Team membership).
 
 ## Evidence method and limitations
