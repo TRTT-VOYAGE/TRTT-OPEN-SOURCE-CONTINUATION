@@ -17,8 +17,22 @@ class ForkBridgeLawTests(unittest.TestCase):
         cls.contributing = CONTRIBUTING.read_text(encoding="utf-8")
         cls.workflow = WORKFLOW.read_text(encoding="utf-8")
 
-    def test_batch_cap_and_identity_fields(self):
-        self.assertIn("at most 20 distinct forks", self.law)
+    def test_batch_cap_is_temporary_and_range_scoped(self):
+        for phrase in (
+            "at most 20 distinct forks per batch",
+            "segment **221–276** (56 records)",
+            "segment **277–332** (56 records)",
+            "records 221–260 remain valid",
+            "records 261–276 only",
+            "returns to **20**",
+        ):
+            self.assertIn(phrase, self.law)
+        self.assertIn("temporary exception only for Wave 1 logical ranges 221–276 and 277–332", self.contributing)
+        self.assertIn("Restore the 20-record cap after Wave 1", self.contributing)
+        self.assertIn("temporary 56-record exception", self.workflow)
+        self.assertIn("After Wave 1 reaches 332/332", self.readme)
+
+    def test_identity_fields_remain_required(self):
         for field in ("original owner", "canonical upstream", "license", "why", "intended", "Team/lane"):
             self.assertIn(field.lower(), self.law.lower())
 
