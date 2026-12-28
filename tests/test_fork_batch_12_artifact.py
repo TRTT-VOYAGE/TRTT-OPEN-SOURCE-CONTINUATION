@@ -18,7 +18,7 @@ class ForkBatch12Tests(unittest.TestCase):
     def test_exact_registry_order_and_twenty(self):
         rows = [line for line in self.text.splitlines() if line.startswith("| ") and line.split("|")[1].strip().isdigit()]
         self.assertEqual([int(line.split("|")[1].strip()) for line in rows], list(range(221, 241)))
-        actual_names = [line.split("|")[2].split("]")[0].split("`")[-1] for line in rows]
+        actual_names = [line.split("|")[2].split("`")[1] for line in rows]
         self.assertEqual(actual_names, EXPECTED)
 
     def test_license_deferred_and_readme_counts(self):
