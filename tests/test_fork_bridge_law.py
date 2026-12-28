@@ -17,20 +17,19 @@ class ForkBridgeLawTests(unittest.TestCase):
         cls.contributing = CONTRIBUTING.read_text(encoding="utf-8")
         cls.workflow = WORKFLOW.read_text(encoding="utf-8")
 
-    def test_batch_cap_is_temporary_and_range_scoped(self):
+    def test_batch_cap_returns_to_twenty_after_wave_one(self):
         for phrase in (
             "at most 20 distinct forks per batch",
-            "segment **221–276** (56 records)",
-            "segment **277–332** (56 records)",
-            "records 221–260 remain valid",
-            "records 261–276 only",
-            "returns to **20**",
+            "Wave 1 is closed at **332/332**",
+            "No active 56-record exception remains",
+            "no more than **20 distinct forks**",
         ):
             self.assertIn(phrase, self.law)
-        self.assertIn("temporary exception only for Wave 1 logical ranges 221–276 and 277–332", self.contributing)
-        self.assertIn("At 332/332, the cap returns to 20", self.contributing)
-        self.assertIn("temporary 56-record exception", self.workflow)
-        self.assertIn("After Wave 1 reaches 332/332", self.readme)
+        self.assertNotIn("may each contain up to 56 distinct records", self.law)
+        self.assertIn("current cap is **20 distinct records per batch**", self.contributing)
+        self.assertIn("20-record cap is active", self.contributing)
+        self.assertIn("no more than **20 distinct TRTT-VOYAGE-owned forks per batch**", self.workflow)
+        self.assertIn("current cap is **20 distinct records per batch**", self.readme)
 
     def test_identity_fields_remain_required(self):
         for field in ("original owner", "canonical upstream", "license", "why", "intended", "Team/lane"):
